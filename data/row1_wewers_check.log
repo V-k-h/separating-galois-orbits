@@ -1,0 +1,56 @@
+== 1. Deformation data: eta = z dx/(x(x-1)), z^6 = f;  C(eta) = (c_6)^(1/7) eta, P = D^7/(x(x-1)f)
+   A f=x^3(x-1)  P = x^3 * (x - 1)^5  deg 8  c6 = 3
+   B f=x(x-1)^3  P = (x - 1)^3 * x^5  deg 8  c6 = 3
+   C f=x(x-1)  P = x^5 * (x - 1)^5  deg 10  c6 = -2
+   D f=x(x-1)(x-lam)^2: c6 = (2) * (lam + 1) * lam^4 ; c13 = 3*lam^2 - 3*lam + 3
+     c6 + lam^7 c13 = (3) * (lam + 3) * lam^4 * (lam - 1)^4 ; c13(4) = -3
+     exactness needs c6 = c13 = 0: lam = -1 and c13(-1) = 2
+== 2. Tail normal forms over GF(7)bar
+   II  y^5(y-1)^2(y-a)/(y-b): residual (a - b + 2)*y^2 + (-3*a - b)*y + 2*a*b -> ideal [a - 3, b + 2]
+   III y(y-1)^3(y-a)^3: residual (3*a + 3)*y + a -> a = -1
+   IV  (y^2+ay+b)^3(y^2+cy+d)/y: residual coefficients [-b*d, 2*a*d, 3*a*c + b - 2*d, -3*a - c] -> with b*d != 0: a = c = 0, d = 4b
+   I   normal form: residual 5
+   II  normal form: residual 2
+   III normal form: residual 6
+   IV  normal form: residual 3
+   V   normal form: residual 6
+== 3. Tail groups
+   III: y(y^2-1)^3 at y = v^3 equals (v^7-v)^3
+   IV: R7(4w^3+3, 4s^3) mod (w^7-w-s^2) = 0
+   IV: R7(U, u) divides the 35-value resolvent prod (sum of 4 roots)^2 at 23 values u in F_49, F_343
+   V: disc_Z(Z^8 - uZ + 1) = 1
+   V: with Z = z1 w/(w-1), (Z-z1)^6 Z - 1/z1 has numerator (-1) * (-z1^8*w + w^7 - 1)
+   Frobenius cycle types I   (S7) [(2, 1, 1, 1, 1, 1), (2, 2, 1, 1, 1), (2, 2, 2, 1), (3, 1, 1, 1, 1), (3, 2, 1, 1), (3, 2, 2), (3, 3, 1), (4, 1, 1, 1), (4, 2, 1), (4, 3), (5, 1, 1), (5, 2), (6, 1), (7,)]
+     all occur in the group: True ; cycle types of the group not seen: [(1, 1, 1, 1, 1, 1, 1)]
+   Frobenius cycle types II  (S8) [(2, 2, 1, 1, 1, 1), (2, 2, 2, 1, 1), (3, 1, 1, 1, 1, 1), (3, 2, 1, 1, 1), (3, 2, 2, 1), (3, 3, 1, 1), (3, 3, 2), (4, 1, 1, 1, 1), (4, 2, 1, 1), (4, 2, 2), (4, 3, 1), (4, 4), (5, 1, 1, 1), (5, 2, 1), (5, 3), (6, 1, 1), (6, 2), (7, 1), (8,)]
+     all occur in the group: True ; cycle types of the group not seen: [(1, 1, 1, 1, 1, 1, 1, 1), (2, 1, 1, 1, 1, 1, 1), (2, 2, 2, 2)]
+   Frobenius cycle types III (7:3) [(1, 1, 1, 1, 1, 1, 1), (3, 3, 1), (7,)]
+     all occur in the group: True ; cycle types of the group not seen: []
+   Frobenius cycle types IV  (AGammaL(1,8)) [(1, 1, 1, 1, 1, 1, 1, 1), (2, 2, 2, 2), (3, 3, 1, 1), (6, 2), (7, 1)]
+     all occur in the group: True ; cycle types of the group not seen: []
+   Frobenius cycle types V   (PSL2(7)) [(1, 1, 1, 1, 1, 1, 1, 1), (2, 2, 2, 2), (3, 3, 1, 1), (4, 4), (7, 1)]
+     all occur in the group: True ; cycle types of the group not seen: []
+== 4. Group theory in S_8 (GAP)
+   al^c = al^3 : True
+   |N(P)| = 42 : True
+   N(P) = P : <c> : True
+   C(P) = P : True
+   N(P) cap C(H0) = H0 : True
+   [N(D7):D7] = 3 : True
+   signs of c, c^2, c^3 = -1, 1, -1 : True
+   I3 = 7:3 : True
+   |Out(7:3)| = 2 : True
+   c^3 normalises I3, not in it : True
+   C_S8(S7) = 1 : True
+   AGammaL(1,8): {'copies': 240, 'containing_I3': 2, 'normaliser_orders': [168, 168], 'normalised_by_c_c2_c3': [[False, True, False], [False, True, False]], 'N_U_I3_is_I3': [True, True], 'in_A8': [True, True], 'Out': [1, 1], 'with_S7': [40320, 40320]}
+     c^3 exchanges the two copies: true
+   PSL(2,7): {'copies': 120, 'containing_I3': 1, 'normaliser_orders': [336], 'normalised_by_c_c2_c3': [[True, True, True]], 'N_U_I3_is_I3': [True], 'in_A8': [True], 'Out': [2], 'with_S7': [40320]}
+   transitive groups of degree 8 with 7 | order and a normal subgroup of index 21: [36]
+== 5. n' and Wewers' counts |L~| = (p-1)/n' * prod h_j/A_j
+   allowed exponents i mod 6: {'I': [0, 1, 2, 3, 4, 5], 'III': [0, 1, 2, 3, 4, 5], 'V': [0, 1, 2, 3, 4, 5], 'II': [0, 3], 'IV': [0, 2, 4]}
+   A: tails ['II', 'I', 'III'], n' = 2, |L~| = N' = 3
+   B: tails ['I', 'II', 'III'], n' = 2, |L~| = N' = 3
+   C: tails ['I', 'I', 'IV'], n' = 3, |L~| = N' = 2
+   D: tails ['I', 'I', 'III', 'V'], n' = 6, |L~| = N' = 1
+   total 3+3+2+1 = 9 = 15 - 6 (characteristic 0 minus characteristic 7 counts, data/charp_count.log)
+ALL CHECKS PASSED

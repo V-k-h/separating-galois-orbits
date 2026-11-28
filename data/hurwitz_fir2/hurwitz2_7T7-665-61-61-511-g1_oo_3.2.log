@@ -1,0 +1,134 @@
+relevant C4 types: [(2, 1, 1, 1, 1, 1), (2, 2, 2, 1), (3, 2, 1, 1), (4, 1, 1, 1), (4, 3), (5, 2), (6, 1)] raw sizes: {(2, 2, 2, 1): 14688, (4, 3): 58848, (6, 1): 117504, (4, 1, 1, 1): 29424, (2, 1, 1, 1, 1, 1): 2928, (3, 2, 1, 1): 58848, (5, 2): 70560}
+7T7-[6,6,5]-61-61-511-g1  split oo  C3=(3, 2, 1, 1)  C4=(2, 1, 1, 1, 1, 1): |Ni| = 390, 1 component(s): [deg 390, genus 41]
+     orbit 0 dessin 0: {(390, 41, 5): 1}
+     orbit 0 dessin 1: {(390, 41, 5): 1}
+     orbit 0 dessin 2: {(390, 41, 5): 1}
+     orbit 0 dessin 3: {(390, 41, 5): 1}
+     orbit 0 dessin 4: {(390, 41, 5): 1}
+     orbit 0 dessin 5: {(390, 41, 5): 1}
+     orbit 0 dessin 6: {(390, 41, 5): 1}
+     orbit 0 dessin 7: {(390, 41, 5): 1}
+     orbit 0 dessin 8: {(390, 41, 5): 1}
+     orbit 0 dessin 9: {(390, 41, 5): 1}
+     orbit 0 dessin 10: {(390, 41, 5): 1}
+     orbit 0 dessin 11: {(390, 41, 5): 1}
+     orbit 1 dessin 0: {(390, 41, 5): 1}
+     orbit 1 dessin 1: {(390, 41, 5): 1}
+     orbit 1 dessin 2: {(390, 41, 5): 1}
+     orbit 2 dessin 0: {(390, 41, 5): 1}
+     orbit 2 dessin 1: {(390, 41, 5): 1}
+     orbit 2 dessin 2: {(390, 41, 5): 1}
+7T7-[6,6,5]-61-61-511-g1  split oo  C3=(3, 2, 1, 1)  C4=(2, 2, 2, 1): |Ni| = 2346, 1 component(s): [deg 2346, genus 370]
+     orbit 0 dessin 0: {(2346, 370, 5): 3}
+     orbit 0 dessin 1: {(2346, 370, 5): 3}
+     orbit 0 dessin 2: {(2346, 370, 5): 3}
+     orbit 0 dessin 3: {(2346, 370, 5): 3}
+     orbit 0 dessin 4: {(2346, 370, 5): 3}
+     orbit 0 dessin 5: {(2346, 370, 5): 3}
+     orbit 0 dessin 6: {(2346, 370, 5): 3}
+     orbit 0 dessin 7: {(2346, 370, 5): 3}
+     orbit 0 dessin 8: {(2346, 370, 5): 3}
+     orbit 0 dessin 9: {(2346, 370, 5): 3}
+     orbit 0 dessin 10: {(2346, 370, 5): 3}
+     orbit 0 dessin 11: {(2346, 370, 5): 3}
+     orbit 1 dessin 0: {(2346, 370, 5): 3}
+     orbit 1 dessin 1: {(2346, 370, 5): 3}
+     orbit 1 dessin 2: {(2346, 370, 5): 3}
+     orbit 2 dessin 0: {(2346, 370, 5): 3}
+     orbit 2 dessin 1: {(2346, 370, 5): 3}
+     orbit 2 dessin 2: {(2346, 370, 5): 3}
+7T7-[6,6,5]-61-61-511-g1  split oo  C3=(3, 2, 1, 1)  C4=(3, 2, 1, 1): |Ni| = 9000, 4 component(s): [deg 96, genus 8]; [deg 198, genus 11]; [deg 294, genus 41]; [deg 8412, genus 1383]
+     orbit 0 dessin 0: {(8412, 1383, 5): 16}
+     orbit 0 dessin 1: {(8412, 1383, 5): 16}
+     orbit 0 dessin 2: {(8412, 1383, 5): 16}
+     orbit 0 dessin 3: {(8412, 1383, 5): 16}
+     orbit 0 dessin 4: {(8412, 1383, 5): 16}
+     orbit 0 dessin 5: {(8412, 1383, 5): 16}
+     orbit 0 dessin 6: {(8412, 1383, 5): 16}
+     orbit 0 dessin 7: {(8412, 1383, 5): 16}
+     orbit 0 dessin 8: {(8412, 1383, 5): 16}
+     orbit 0 dessin 9: {(8412, 1383, 5): 16}
+     orbit 0 dessin 10: {(8412, 1383, 5): 16}
+     orbit 0 dessin 11: {(8412, 1383, 5): 16}
+     orbit 1 dessin 0: {(294, 41, 5): 3, (8412, 1383, 5): 12, (96, 8, 5): 1}
+     orbit 1 dessin 1: {(8412, 1383, 5): 12, (96, 8, 5): 1, (294, 41, 5): 3}
+     orbit 1 dessin 2: {(8412, 1383, 5): 12, (294, 41, 5): 3, (96, 8, 5): 1}
+     orbit 2 dessin 0: {(8412, 1383, 5): 14, (198, 11, 5): 2}
+     orbit 2 dessin 1: {(8412, 1383, 5): 14, (198, 11, 5): 2}
+     orbit 2 dessin 2: {(198, 11, 5): 2, (8412, 1383, 5): 14}
+7T7-[6,6,5]-61-61-511-g1  split oo  C3=(3, 2, 1, 1)  C4=(4, 1, 1, 1): |Ni| = 4304, 1 component(s): [deg 4304, genus 699]
+     orbit 0 dessin 0: {(4304, 699, 5): 10}
+     orbit 0 dessin 1: {(4304, 699, 5): 10}
+     orbit 0 dessin 2: {(4304, 699, 5): 10}
+     orbit 0 dessin 3: {(4304, 699, 5): 10}
+     orbit 0 dessin 4: {(4304, 699, 5): 10}
+     orbit 0 dessin 5: {(4304, 699, 5): 10}
+     orbit 0 dessin 6: {(4304, 699, 5): 10}
+     orbit 0 dessin 7: {(4304, 699, 5): 10}
+     orbit 0 dessin 8: {(4304, 699, 5): 10}
+     orbit 0 dessin 9: {(4304, 699, 5): 10}
+     orbit 0 dessin 10: {(4304, 699, 5): 10}
+     orbit 0 dessin 11: {(4304, 699, 5): 10}
+     orbit 1 dessin 0: {(4304, 699, 5): 10}
+     orbit 1 dessin 1: {(4304, 699, 5): 10}
+     orbit 1 dessin 2: {(4304, 699, 5): 10}
+     orbit 2 dessin 0: {(4304, 699, 5): 10}
+     orbit 2 dessin 1: {(4304, 699, 5): 10}
+     orbit 2 dessin 2: {(4304, 699, 5): 10}
+7T7-[6,6,5]-61-61-511-g1  split oo  C3=(3, 2, 1, 1)  C4=(4, 3): |Ni| = 9808, 1 component(s): [deg 9808, genus 1598]
+     orbit 0 dessin 0: {(9808, 1598, 5): 10}
+     orbit 0 dessin 1: {(9808, 1598, 5): 10}
+     orbit 0 dessin 2: {(9808, 1598, 5): 10}
+     orbit 0 dessin 3: {(9808, 1598, 5): 10}
+     orbit 0 dessin 4: {(9808, 1598, 5): 10}
+     orbit 0 dessin 5: {(9808, 1598, 5): 10}
+     orbit 0 dessin 6: {(9808, 1598, 5): 10}
+     orbit 0 dessin 7: {(9808, 1598, 5): 10}
+     orbit 0 dessin 8: {(9808, 1598, 5): 10}
+     orbit 0 dessin 9: {(9808, 1598, 5): 10}
+     orbit 0 dessin 10: {(9808, 1598, 5): 10}
+     orbit 0 dessin 11: {(9808, 1598, 5): 10}
+     orbit 1 dessin 0: {(9808, 1598, 5): 10}
+     orbit 1 dessin 1: {(9808, 1598, 5): 10}
+     orbit 1 dessin 2: {(9808, 1598, 5): 10}
+     orbit 2 dessin 0: {(9808, 1598, 5): 10}
+     orbit 2 dessin 1: {(9808, 1598, 5): 10}
+     orbit 2 dessin 2: {(9808, 1598, 5): 10}
+7T7-[6,6,5]-61-61-511-g1  split oo  C3=(3, 2, 1, 1)  C4=(5, 2): |Ni| = 11760, 1 component(s): [deg 11760, genus 2005]
+     orbit 0 dessin 0: {(11760, 2005, 5): 16}
+     orbit 0 dessin 1: {(11760, 2005, 5): 16}
+     orbit 0 dessin 2: {(11760, 2005, 5): 16}
+     orbit 0 dessin 3: {(11760, 2005, 5): 16}
+     orbit 0 dessin 4: {(11760, 2005, 5): 16}
+     orbit 0 dessin 5: {(11760, 2005, 5): 16}
+     orbit 0 dessin 6: {(11760, 2005, 5): 16}
+     orbit 0 dessin 7: {(11760, 2005, 5): 16}
+     orbit 0 dessin 8: {(11760, 2005, 5): 16}
+     orbit 0 dessin 9: {(11760, 2005, 5): 16}
+     orbit 0 dessin 10: {(11760, 2005, 5): 16}
+     orbit 0 dessin 11: {(11760, 2005, 5): 16}
+     orbit 1 dessin 0: {(11760, 2005, 5): 16}
+     orbit 1 dessin 1: {(11760, 2005, 5): 16}
+     orbit 1 dessin 2: {(11760, 2005, 5): 16}
+     orbit 2 dessin 0: {(11760, 2005, 5): 16}
+     orbit 2 dessin 1: {(11760, 2005, 5): 16}
+     orbit 2 dessin 2: {(11760, 2005, 5): 16}
+7T7-[6,6,5]-61-61-511-g1  split oo  C3=(3, 2, 1, 1)  C4=(6, 1): |Ni| = 18792, 1 component(s): [deg 18792, genus 3103]
+     orbit 0 dessin 0: {(18792, 3103, 5): 28}
+     orbit 0 dessin 1: {(18792, 3103, 5): 28}
+     orbit 0 dessin 2: {(18792, 3103, 5): 28}
+     orbit 0 dessin 3: {(18792, 3103, 5): 28}
+     orbit 0 dessin 4: {(18792, 3103, 5): 28}
+     orbit 0 dessin 5: {(18792, 3103, 5): 28}
+     orbit 0 dessin 6: {(18792, 3103, 5): 28}
+     orbit 0 dessin 7: {(18792, 3103, 5): 28}
+     orbit 0 dessin 8: {(18792, 3103, 5): 28}
+     orbit 0 dessin 9: {(18792, 3103, 5): 28}
+     orbit 0 dessin 10: {(18792, 3103, 5): 28}
+     orbit 0 dessin 11: {(18792, 3103, 5): 28}
+     orbit 1 dessin 0: {(18792, 3103, 5): 28}
+     orbit 1 dessin 1: {(18792, 3103, 5): 28}
+     orbit 1 dessin 2: {(18792, 3103, 5): 28}
+     orbit 2 dessin 0: {(18792, 3103, 5): 28}
+     orbit 2 dessin 1: {(18792, 3103, 5): 28}
+     orbit 2 dessin 2: {(18792, 3103, 5): 28}

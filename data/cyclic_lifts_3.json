@@ -1,0 +1,1108 @@
+[
+ {
+  "name": "7T6-[5,4,6]-511-421-322-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   3
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "8T50-[10,10,3]-521-521-3311-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   1,
+   7,
+   6
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    3
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    3
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {},
+   "3": {}
+  }
+ },
+ {
+  "name": "8T50-[12,12,3]-431-431-3311-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   6,
+   5,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {}
+  }
+ },
+ {
+  "name": "9T33-[10,10,4]-522-522-42111-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   4,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "9T34-[10,12,6]-5211-432-3222-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   8
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "9T34-[14,12,2]-72-432-222111-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   8
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "9T34-[14,3,6]-72-33111-3222-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "9T34-[15,20,2]-531-54-222111-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   7
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "9T34-[20,4,6]-54-42111-3222-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   4,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "9T34-[7,14,4]-711-72-411111-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   1
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "9T34-[8,3,6]-81-3111111-63-g0",
+  "genus": 0,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   1
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "7T6-[7,4,4]-7-421-421-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   8,
+   12,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {}
+  }
+ },
+ {
+  "name": "7T6-[7,4,5]-7-421-511-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   12,
+   6
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "7T6-[7,4,6]-7-421-322-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   2,
+   6
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "7T6-[7,5,3]-7-511-331-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   3,
+   5
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "7T6-[7,5,5]-7-511-511-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   8,
+   2,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {}
+  }
+ },
+ {
+  "name": "7T6-[7,5,6]-7-511-322-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   1,
+   6
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "7T7-[10,10,3]-52-52-331-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   1,
+   1,
+   1,
+   3
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {},
+   "3": {}
+  }
+ },
+ {
+  "name": "7T7-[10,10,5]-52-52-511-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   1,
+   3,
+   6
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {}
+  }
+ },
+ {
+  "name": "7T7-[12,12,3]-43-43-331-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   1,
+   3
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "7T7-[5,12,12]-511-43-43-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   4,
+   2,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {}
+  }
+ },
+ {
+  "name": "7T7-[6,6,5]-61-61-511-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   12,
+   3,
+   3
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {}
+  }
+ },
+ {
+  "name": "7T7-[7,4,10]-7-4111-52-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   6,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "8T33-[6,6,3]-62-62-3311-g1",
+  "genus": 1,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   1
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "8T46-[8,6,4]-8-3221-422-g1",
+  "genus": 1,
+  "full": true,
+  "orbit_sizes": [
+   1,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "8T48-[7,7,3]-71-71-3311-g1",
+  "genus": 1,
+  "full": true,
+  "orbit_sizes": [
+   4,
+   2,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {}
+  }
+ },
+ {
+  "name": "8T49-[6,6,3]-62-62-3311-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   2,
+   3
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "8T50-[8,4,4]-8-41111-44-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   1,
+   4
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "8T50-[8,4,6]-8-41111-62-g1",
+  "genus": 1,
+  "full": false,
+  "orbit_sizes": [
+   4,
+   7
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "9T23-[6,6,6]-621-621-621-g1",
+  "genus": 1,
+  "full": true,
+  "orbit_sizes": [
+   2,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {}
+  }
+ },
+ {
+  "name": "7T6-[7,7,3]-7-7-331-g2",
+  "genus": 2,
+  "full": false,
+  "orbit_sizes": [
+   1,
+   5,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {}
+  }
+ },
+ {
+  "name": "7T6-[7,7,6]-7-7-322-g2",
+  "genus": 2,
+  "full": false,
+  "orbit_sizes": [
+   1,
+   2,
+   2,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    3
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    3
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {},
+   "3": {}
+  }
+ },
+ {
+  "name": "7T7-[7,12,12]-7-43-43-g2",
+  "genus": 2,
+  "full": false,
+  "orbit_sizes": [
+   1,
+   4,
+   2,
+   2
+  ],
+  "complete": true,
+  "constant_on_orbits": true,
+  "partition_battery": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "partition_combined": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "newly_separated": false,
+  "differing": [],
+  "n_differing": 0,
+  "example": {
+   "0": {},
+   "1": {},
+   "2": {},
+   "3": {}
+  }
+ }
+]

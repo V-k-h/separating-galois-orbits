@@ -1,0 +1,11 @@
+7T6-[7,5,5]-7-511-511-g1: 12 transitive triples with cycle types [(7,), (5, 1, 1), (5, 1, 1)], group orders [2520]; census 12 dessins in orbits [8, 2, 2]
+  stored maps [1, 2, 3, 7, 9, 10, 11, 12]: [K:Q] = 8, ramification ((7,), (5, 1, 1), (5, 1, 1)), invariant degrees {'j': 4, 'I': 8} -> orbit size in [8, 8]
+  stored maps [4, 6]: [K:Q] = 2, ramification ((7,), (5, 1, 1), (5, 1, 1)), invariant degrees {'j': 1, 'I': 2} -> orbit size in [2, 2]
+  stored maps [5, 8]: [K:Q] = 2, ramification ((7,), (5, 1, 1), (5, 1, 1)), invariant degrees {'j': 2} -> orbit size in [2, 2]
+  orbit sizes [2, 2, 8], disjoint (distinct j); lifting-invariant classes [2, 2, 8]; all 12 dessins covered; so the classes are the Galois orbits
+  7T6-[7,5,5]-7-511-511-g1: orbit partition proved without path tracking: True
+7T7-[6,6,6]-61-61-322-g1: 13 transitive triples with cycle types [(6, 1), (6, 1), (3, 2, 2)], group orders [5040]; census 13 dessins in orbits [10, 3]
+  stored maps [1, 2, 3, 4, 5, 6, 7, 8, 12, 13]: [K:Q] = 10, ramification ((6, 1), (6, 1), (3, 2, 2)), invariant degrees {'j': 5} -> orbit size in [5, 10]
+  stored maps [9, 10, 11]: [K:Q] = 3, ramification ((6, 1), (6, 1), (3, 2, 2)), invariant degrees {'j': 3} -> orbit size in [3, 3]
+  family of [K:Q] = 10: orbit size 5 or 10 (j has degree 5); it lies in the Moebius class of size 10, which has no real dessin, so its size is even: 10. The family of [K:Q] = 3 has orbit size 3 (j has degree 3) and fills the other class. So the Moebius classes are the Galois orbits.
+  7T7-[6,6,6]-61-61-322-g1: orbit partition proved without path tracking: True

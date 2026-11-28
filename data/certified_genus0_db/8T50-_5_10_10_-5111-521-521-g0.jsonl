@@ -1,0 +1,11 @@
+{"map": 1, "embedding": 0, "triple": [0, 2], "error": null, "seconds": 77.7}
+{"map": 1, "embedding": 1, "triple": [0, 5], "error": null, "seconds": 78.3}
+{"map": 1, "embedding": 2, "triple": [0, 4], "error": null, "seconds": 599.4}
+{"map": 1, "embedding": 3, "triple": [0, 0], "error": null, "seconds": 23.4}
+{"map": 1, "embedding": 4, "triple": [0, 6], "error": null, "seconds": 24.5}
+{"map": 1, "embedding": 5, "triple": [0, 7], "error": null, "seconds": 465.1}
+{"map": 1, "embedding": 6, "triple": [0, 1], "error": null, "seconds": 452.4}
+{"map": 1, "embedding": 7, "triple": [0, 3], "error": null, "seconds": 1492.2}
+{"map": 3, "embedding": 0, "triple": [1, 2], "error": null, "seconds": 282.7}
+{"map": 3, "embedding": 1, "triple": [1, 0], "error": null, "seconds": 295.8}
+{"map": 3, "embedding": 2, "triple": [1, 1], "error": null, "seconds": 297.3}

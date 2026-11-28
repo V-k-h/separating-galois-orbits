@@ -1,0 +1,17 @@
+8T49-[15,4,4]-53-4211-4211-g0 map 12 embedding 0 -> (0, 0)  59s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 0 -> (1, 13)  1359s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 1 -> (1, 5)  484s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 2 -> (1, 6)  481s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 3 -> (1, 0)  175s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 4 -> (1, 1)  182s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 5 -> (1, 10)  48s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 6 -> (1, 11)  49s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 7 -> (1, 8)  171s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 8 -> (1, 9)  170s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 9 -> None step size underflow at s = 0.508826 on g1 2711s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 10 -> None step size underflow at s = 0.473219 on g1 3497s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 11 -> (1, 7)  46s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 12 -> (1, 2)  42s
+8T49-[15,4,4]-53-4211-4211-g0 map 1 embedding 13 -> (1, 12)  457s
+8T49-[15,4,4]-53-4211-4211-g0 orbits [(1, 'A', 12), (14, 'B', 1)] partition proved: True
+orbit partition proved for 6 of the 6 passports

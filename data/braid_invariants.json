@@ -1,0 +1,278 @@
+{
+ "7T6-[5,4,6]-511-421-322-g0": {
+  "0": [
+   {
+    "point": "0:e5",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 8,
+      "exponent_sum": 8,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 4,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   },
+   {
+    "point": "1:e1",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 18,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 16,
+      "exponent_sum": 8,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   },
+   {
+    "point": "1:e2",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 10,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 14,
+      "exponent_sum": 8,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   },
+   {
+    "point": "1:e4",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 8,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 10,
+      "exponent_sum": 8,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   },
+   {
+    "point": "oo:e3",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 6,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 6,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   }
+  ],
+  "1": [
+   {
+    "point": "0:e5",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 8,
+      "exponent_sum": 8,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 6,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   },
+   {
+    "point": "1:e1",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 8,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 20,
+      "exponent_sum": 8,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   },
+   {
+    "point": "1:e2",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 6,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 20,
+      "exponent_sum": 8,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   },
+   {
+    "point": "1:e4",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 8,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 10,
+      "exponent_sum": 8,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   },
+   {
+    "point": "oo:e3",
+    "n": 7,
+    "genus_hyperelliptic": 3,
+    "checks": [
+     {
+      "length": 6,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     },
+     {
+      "length": 8,
+      "exponent_sum": -4,
+      "d_minus_cycles": 4
+     }
+    ],
+    "orders": {
+     "3": 9170703360,
+     "5": 457002000000000,
+     "7": 546914437209907200
+    },
+    "full": {
+     "3": true,
+     "5": true,
+     "7": true
+    }
+   }
+  ]
+ }
+}

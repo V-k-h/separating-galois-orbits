@@ -1,0 +1,2 @@
+(-5, 8, -1) lc(D) = 2 * 7; disc(D) = 2^11 * 7^3; Res(N,M) = -1 * 2^16 * 7^2; disc(Q) = -1 * 7; b = 2^3; r-1 = -1 * 2 ; degenerate exactly at p in [2, 7]
+(3, -24, -5) lc(D) = -1 * 2 * 3 * 5 * 7; disc(D) = 2^11 * 3^4 * 5^8 * 7^3; Res(N,M) = 2^16 * 5^21 * 7^2; disc(Q) = 3 * 5 * 7; b = -1 * 2^3 * 3; r-1 = -1 * 2 * 3 ; degenerate exactly at p in [2, 3, 5, 7]

@@ -1,0 +1,46 @@
+relevant C4 types: [(2, 1, 1, 1, 1, 1), (3, 2, 1, 1), (4, 1, 1, 1), (4, 3), (6, 1)] raw sizes: {(4, 3): 7700, (6, 1): 16800, (4, 1, 1, 1): 4900, (2, 1, 1, 1, 1, 1): 560, (3, 2, 1, 1): 9100}
+7T7-[7,4,10]-7-4111-52-g1  split 1  C3=(3, 1, 1, 1, 1)  C4=(2, 1, 1, 1, 1, 1): |Ni| = 56, 1 component(s): [deg 56, genus 7]
+     orbit 0 dessin 0: {(56, 7, 4): 1}
+     orbit 0 dessin 1: {(56, 7, 4): 1}
+     orbit 0 dessin 2: {(56, 7, 4): 1}
+     orbit 0 dessin 3: {(56, 7, 4): 1}
+     orbit 0 dessin 4: {(56, 7, 4): 1}
+     orbit 0 dessin 5: {(56, 7, 4): 1}
+     orbit 1 dessin 0: {(56, 7, 4): 1}
+     orbit 1 dessin 1: {(56, 7, 4): 1}
+7T7-[7,4,10]-7-4111-52-g1  split 1  C3=(3, 1, 1, 1, 1)  C4=(3, 2, 1, 1): |Ni| = 910, 1 component(s): [deg 910, genus 164]
+     orbit 0 dessin 0: {(910, 164, 4): 6}
+     orbit 0 dessin 1: {(910, 164, 4): 6}
+     orbit 0 dessin 2: {(910, 164, 4): 6}
+     orbit 0 dessin 3: {(910, 164, 4): 6}
+     orbit 0 dessin 4: {(910, 164, 4): 6}
+     orbit 0 dessin 5: {(910, 164, 4): 6}
+     orbit 1 dessin 0: {(910, 164, 4): 6}
+     orbit 1 dessin 1: {(910, 164, 4): 6}
+7T7-[7,4,10]-7-4111-52-g1  split 1  C3=(3, 1, 1, 1, 1)  C4=(4, 1, 1, 1): |Ni| = 490, 1 component(s): [deg 490, genus 105]
+     orbit 0 dessin 0: {(490, 105, 4): 4}
+     orbit 0 dessin 1: {(490, 105, 4): 4}
+     orbit 0 dessin 2: {(490, 105, 4): 4}
+     orbit 0 dessin 3: {(490, 105, 4): 4}
+     orbit 0 dessin 4: {(490, 105, 4): 4}
+     orbit 0 dessin 5: {(490, 105, 4): 4}
+     orbit 1 dessin 0: {(490, 105, 4): 4}
+     orbit 1 dessin 1: {(490, 105, 4): 4}
+7T7-[7,4,10]-7-4111-52-g1  split 1  C3=(3, 1, 1, 1, 1)  C4=(4, 3): |Ni| = 770, 2 component(s): [deg 385, genus 86]; [deg 385, genus 86]
+     orbit 0 dessin 0: {(385, 86, 1): 2}
+     orbit 0 dessin 1: {(385, 86, 1): 2}
+     orbit 0 dessin 2: {(385, 86, 1): 2}
+     orbit 0 dessin 3: {(385, 86, 1): 2}
+     orbit 0 dessin 4: {(385, 86, 1): 2}
+     orbit 0 dessin 5: {(385, 86, 1): 2}
+     orbit 1 dessin 0: {(385, 86, 1): 2}
+     orbit 1 dessin 1: {(385, 86, 1): 2}
+7T7-[7,4,10]-7-4111-52-g1  split 1  C3=(3, 1, 1, 1, 1)  C4=(6, 1): |Ni| = 1680, 2 component(s): [deg 840, genus 194]; [deg 840, genus 194]
+     orbit 0 dessin 0: {(840, 194, 4): 6}
+     orbit 0 dessin 1: {(840, 194, 4): 6}
+     orbit 0 dessin 2: {(840, 194, 4): 6}
+     orbit 0 dessin 3: {(840, 194, 4): 6}
+     orbit 0 dessin 4: {(840, 194, 4): 6}
+     orbit 0 dessin 5: {(840, 194, 4): 6}
+     orbit 1 dessin 0: {(840, 194, 4): 6}
+     orbit 1 dessin 1: {(840, 194, 4): 6}

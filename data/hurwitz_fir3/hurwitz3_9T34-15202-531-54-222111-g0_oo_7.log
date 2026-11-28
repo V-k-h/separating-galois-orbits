@@ -1,0 +1,1 @@
+slurm/common.sh: line 6: 2946780 Killed                  apptainer exec --bind $SCRATCH --home $D/home --pwd $D/code $SIF "$@"

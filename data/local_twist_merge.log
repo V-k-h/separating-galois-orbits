@@ -1,0 +1,41 @@
+('dr_fails_without_star', 11) 1666
+('dr_fails_without_star', 3) 1666
+('dr_fails_without_star', 5) 1666
+('dr_fails_without_star', 7) 1666
+('dr_ok_given_star', 11) 8376
+('dr_ok_given_star', 3) 8376
+('dr_ok_given_star', 5) 8376
+('dr_ok_given_star', 7) 8376
+('dr_ok_star_and_p_divides', 11) 9
+('dr_ok_star_and_p_divides', 3) 4926
+('dr_ok_star_and_p_divides', 5) 2422
+('dr_ok_star_and_p_divides', 7) 883
+('neg', 11, 'twisted') 0
+('neg', 11, 'untwisted') 78
+('neg', 3, 'twisted') 187
+('neg', 3, 'untwisted') 576
+('neg', 5, 'twisted') 0
+('neg', 5, 'untwisted') 78
+('neg', 7, 'twisted') 0
+('neg', 7, 'untwisted') 78
+('neg_without_star', 11) 78
+('neg_without_star', 3) 179
+('neg_without_star', 5) 78
+('neg_without_star', 7) 78
+('points', 11) 12342
+('points', 3) 12342
+('points', 5) 12342
+('points', 7) 12342
+('selftwist', '3', '01') 3
+('selftwist_C3', '3', '01') 3
+('selftwist_local_ok', '3', '01') 3
+('star_and_p_divides', 11) 9
+('star_and_p_divides', 3) 4926
+('star_and_p_divides', 5) 2422
+('star_and_p_divides', 7) 883
+('star_fails', 11) 3966
+('star_fails', 3) 3966
+('star_fails', 5) 3966
+('star_fails', 7) 3966
+n_dessins 6171
+mismatches []

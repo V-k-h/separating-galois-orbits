@@ -1,0 +1,13 @@
+class (7, 2) centraliser lifts commute (K_C = 1): True
+class (3, 3, 1, 1, 1) centraliser lifts commute (K_C = 1): True
+class (3, 1, 1, 1, 1, 1, 1) centraliser lifts commute (K_C = 1): True
+class (6, 3) centraliser lifts commute (K_C = 1): True
+class (3, 2, 2, 2) centraliser lifts commute (K_C = 1): False
+9T34-[14,3,6]-72-33111-3222-g0 split oo C3 (3, 1, 1, 1, 1, 1, 1) C4 (6, 3) |Ni| 5180 components 2 z per component {0: {-1: 2590}, 1: {1: 2590}}
+   orbit 0 dessin 0: cusps by (z, width) {(-1, 2): 4, (1, 2): 4}
+   orbit 1 dessin 0: cusps by (z, width) {(-1, 2): 4, (1, 2): 4}
+   orbit 1 dessin 1: cusps by (z, width) {(-1, 2): 4, (1, 2): 4}
+9T34-[14,3,6]-72-33111-3222-g0 split oo C3 (3, 1, 1, 1, 1, 1, 1) C4 (7, 2) |Ni| 6258 components 2 z per component {0: {1: 3248}, 1: {-1: 3010}}
+   orbit 0 dessin 0: cusps by (z, width) {(-1, 6): 6, (1, 6): 6}
+   orbit 1 dessin 0: cusps by (z, width) {(-1, 6): 6, (1, 6): 6}
+   orbit 1 dessin 1: cusps by (z, width) {(-1, 6): 6, (1, 6): 6}

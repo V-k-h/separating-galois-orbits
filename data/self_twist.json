@@ -1,0 +1,51 @@
+{
+ "8T50-[12,12,3]-431-431-3311-g0 orbit 0": {
+  "order3": 9170703360,
+  "self_twists": [],
+  "twist_orders": []
+ },
+ "8T50-[12,12,3]-431-431-3311-g0 orbit 1": {
+  "order3": 9170703360,
+  "self_twists": [],
+  "twist_orders": []
+ },
+ "8T50-[12,12,3]-431-431-3311-g0 orbit 2": {
+  "order3": 24192,
+  "self_twists": [
+   [
+    4,
+    4
+   ]
+  ],
+  "twist_orders": [
+   2
+  ]
+ },
+ "6T16-[5,6,6]-51-321-321-g0 orbit 0": {
+  "order3": 240,
+  "self_twists": [
+   [
+    0,
+    4
+   ]
+  ],
+  "twist_orders": [
+   2
+  ]
+ },
+ "6T16-[5,6,6]-51-321-321-g0 orbit 1": {
+  "order3": 51840,
+  "self_twists": [],
+  "twist_orders": []
+ },
+ "7T6-[5,4,6]-511-421-322-g0 orbit 0": {
+  "order3": 9170703360,
+  "self_twists": [],
+  "twist_orders": []
+ },
+ "7T6-[5,4,6]-511-421-322-g0 orbit 1": {
+  "order3": 9170703360,
+  "self_twists": [],
+  "twist_orders": []
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "corrected rule agrees": 9533,
+ "corrected rule tested": 9533,
+ "d-cycle points (d even): eta(g_x) = -1, neg = True": 312,
+ "number of quadratic eta = 1": 7932,
+ "records (dessin, p) without (*)": 7932,
+ "skipped: p divides d": 1623,
+ "skipped: twisted": 4708
+}

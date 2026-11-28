@@ -1,0 +1,10 @@
+Q-rational maps (18 of Table 1, 983 library maps): 1001 of 1001 recursions certified exactly (12s)
+Singerman k (W5): 6 realisations certified, markings = all orders of the cone points: True
+Singerman j (4T4-[3,3,2]-31-31-22-g0): 6 realisations certified, markings = all orders of the cone points: True
+Singerman j' (4T4-[3,3,2]-31-31-22-g0): 6 realisations certified, markings = all orders of the cone points: True
+Singerman i (4T3-[4,2,2]-4-22-211-g0): 6 realisations certified, markings = all orders of the cone points: True
+Singerman h (6T8-[4,3,2]-411-33-222-g0): 6 realisations certified, markings = all orders of the cone points: True
+Singerman g (6T14-[5,4,2]-51-411-222-g0): 6 realisations certified, markings = all orders of the cone points: True
+Singerman c (8T37-[7,2,3]-71-2222-3311-g0): 6 realisations certified, markings = all orders of the cone points: True
+Singerman b (9T27-[7,2,3]-711-22221-333-g0): 6 realisations certified, markings = all orders of the cone points: True
+all recursions certified exactly: True (487s)

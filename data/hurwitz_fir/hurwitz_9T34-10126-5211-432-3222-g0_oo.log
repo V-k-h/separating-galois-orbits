@@ -1,0 +1,41 @@
+relevant C4 types: [(2, 2, 2, 2, 1), (3, 2, 2, 1, 1), (4, 3, 2), (5, 2, 2)] raw sizes: {(4, 3, 2): 49420, (3, 2, 2, 1, 1): 20660, (2, 2, 2, 2, 1): 2830, (5, 2, 2): 29640}
+9T34-[10,12,6]-5211-432-3222-g0  split oo  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(2, 2, 2, 2, 1): |Ni| = 107, 1 component(s): [deg 107, genus 2]
+     orbit 0 dessin 0: {(107, 2, 3): 1}
+     orbit 1 dessin 0: {(107, 2, 3): 1}
+     orbit 1 dessin 1: {(107, 2, 3): 1}
+     orbit 1 dessin 2: {(107, 2, 3): 1}
+     orbit 1 dessin 3: {(107, 2, 3): 1}
+     orbit 1 dessin 4: {(107, 2, 3): 1}
+     orbit 1 dessin 5: {(107, 2, 3): 1}
+     orbit 1 dessin 6: {(107, 2, 3): 1}
+     orbit 1 dessin 7: {(107, 2, 3): 1}
+9T34-[10,12,6]-5211-432-3222-g0  split oo  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(3, 2, 2, 1, 1): |Ni| = 792, 1 component(s): [deg 792, genus 66]
+     orbit 0 dessin 0: {(792, 66, 1): 3}
+     orbit 1 dessin 0: {(792, 66, 1): 3}
+     orbit 1 dessin 1: {(792, 66, 1): 3}
+     orbit 1 dessin 2: {(792, 66, 1): 3}
+     orbit 1 dessin 3: {(792, 66, 1): 3}
+     orbit 1 dessin 4: {(792, 66, 1): 3}
+     orbit 1 dessin 5: {(792, 66, 1): 3}
+     orbit 1 dessin 6: {(792, 66, 1): 3}
+     orbit 1 dessin 7: {(792, 66, 1): 3}
+9T34-[10,12,6]-5211-432-3222-g0  split oo  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(4, 3, 2): |Ni| = 2390, 1 component(s): [deg 2390, genus 330]
+     orbit 0 dessin 0: {(2390, 330, 2): 6}
+     orbit 1 dessin 0: {(2390, 330, 2): 6}
+     orbit 1 dessin 1: {(2390, 330, 2): 6}
+     orbit 1 dessin 2: {(2390, 330, 2): 6}
+     orbit 1 dessin 3: {(2390, 330, 2): 6}
+     orbit 1 dessin 4: {(2390, 330, 2): 6}
+     orbit 1 dessin 5: {(2390, 330, 2): 6}
+     orbit 1 dessin 6: {(2390, 330, 2): 6}
+     orbit 1 dessin 7: {(2390, 330, 2): 6}
+9T34-[10,12,6]-5211-432-3222-g0  split oo  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(5, 2, 2): |Ni| = 1390, 1 component(s): [deg 1390, genus 197]
+     orbit 0 dessin 0: {(1390, 197, 6): 3}
+     orbit 1 dessin 0: {(1390, 197, 6): 3}
+     orbit 1 dessin 1: {(1390, 197, 6): 3}
+     orbit 1 dessin 2: {(1390, 197, 6): 3}
+     orbit 1 dessin 3: {(1390, 197, 6): 3}
+     orbit 1 dessin 4: {(1390, 197, 6): 3}
+     orbit 1 dessin 5: {(1390, 197, 6): 3}
+     orbit 1 dessin 6: {(1390, 197, 6): 3}
+     orbit 1 dessin 7: {(1390, 197, 6): 3}

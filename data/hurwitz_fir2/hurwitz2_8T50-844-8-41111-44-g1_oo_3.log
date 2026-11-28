@@ -1,0 +1,31 @@
+relevant C4 types: [(4, 2, 1, 1), (4, 4), (5, 3), (6, 2), (7, 1)] raw sizes: {(4, 4): 3792, (6, 2): 9760, (7, 1): 13440, (4, 2, 1, 1): 4224, (5, 3): 8064}
+8T50-[8,4,4]-8-41111-44-g1  split oo  C3=(3, 1, 1, 1, 1, 1)  C4=(4, 2, 1, 1): |Ni| = 528, 1 component(s): [deg 528, genus 105]
+     orbit 0 dessin 0: {(528, 105, 4): 2}
+     orbit 1 dessin 0: {(528, 105, 4): 2}
+     orbit 1 dessin 1: {(528, 105, 4): 2}
+     orbit 1 dessin 2: {(528, 105, 4): 2}
+     orbit 1 dessin 3: {(528, 105, 4): 2}
+8T50-[8,4,4]-8-41111-44-g1  split oo  C3=(3, 1, 1, 1, 1, 1)  C4=(4, 4): |Ni| = 468, 1 component(s): [deg 468, genus 108]
+     orbit 0 dessin 0: {(468, 108, 4): 2}
+     orbit 1 dessin 0: {(468, 108, 4): 2}
+     orbit 1 dessin 1: {(468, 108, 4): 2}
+     orbit 1 dessin 2: {(468, 108, 4): 2}
+     orbit 1 dessin 3: {(468, 108, 4): 2}
+8T50-[8,4,4]-8-41111-44-g1  split oo  C3=(3, 1, 1, 1, 1, 1)  C4=(5, 3): |Ni| = 1008, 1 component(s): [deg 1008, genus 214]
+     orbit 0 dessin 0: {(1008, 214, 4): 8}
+     orbit 1 dessin 0: {(1008, 214, 4): 8}
+     orbit 1 dessin 1: {(1008, 214, 4): 8}
+     orbit 1 dessin 2: {(1008, 214, 4): 8}
+     orbit 1 dessin 3: {(1008, 214, 4): 8}
+8T50-[8,4,4]-8-41111-44-g1  split oo  C3=(3, 1, 1, 1, 1, 1)  C4=(6, 2): |Ni| = 1204, 1 component(s): [deg 1204, genus 273]
+     orbit 0 dessin 0: {(1204, 273, 4): 8}
+     orbit 1 dessin 0: {(1204, 273, 4): 8}
+     orbit 1 dessin 1: {(1204, 273, 4): 8}
+     orbit 1 dessin 2: {(1204, 273, 4): 8}
+     orbit 1 dessin 3: {(1204, 273, 4): 8}
+8T50-[8,4,4]-8-41111-44-g1  split oo  C3=(3, 1, 1, 1, 1, 1)  C4=(7, 1): |Ni| = 1680, 1 component(s): [deg 1680, genus 387]
+     orbit 0 dessin 0: {(1680, 387, 4): 8}
+     orbit 1 dessin 0: {(1680, 387, 4): 8}
+     orbit 1 dessin 1: {(1680, 387, 4): 8}
+     orbit 1 dessin 2: {(1680, 387, 4): 8}
+     orbit 1 dessin 3: {(1680, 387, 4): 8}

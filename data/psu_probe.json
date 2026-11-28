@@ -1,0 +1,56 @@
+{
+ "0": {
+  "dim": 6,
+  "charpolys_over_Z": [
+   "(x - 1)^2 * (x^2 - x + 1) * (x^2 + 1)",
+   "(x - 1)^2 * (x^2 - x + 1) * (x^2 + 1)",
+   "(x + 1)^2 * (x^2 + x + 1)^2"
+  ],
+  "order3": 9170703360,
+  "structure3": "C2 . PSp(6,3)",
+  "contains_minus1": true,
+  "derived_order": 9170703360,
+  "derived_structure": "C2 . PSp(6,3)",
+  "End_G_dim_over_F3": 1,
+  "End_Gderived_dim_over_F3": 1,
+  "Gderived_abs_irreducible": true,
+  "order9": 95928796265538862080,
+  "kernel_rank_mod9": 21
+ },
+ "1": {
+  "dim": 6,
+  "charpolys_over_Z": [
+   "(x - 1)^2 * (x^2 - x + 1) * (x^2 + 1)",
+   "(x - 1)^2 * (x^2 - x + 1) * (x^2 + 1)",
+   "(x + 1)^2 * (x^2 + x + 1)^2"
+  ],
+  "order3": 9170703360,
+  "structure3": "C2 . PSp(6,3)",
+  "contains_minus1": true,
+  "derived_order": 9170703360,
+  "derived_structure": "C2 . PSp(6,3)",
+  "End_G_dim_over_F3": 1,
+  "End_Gderived_dim_over_F3": 1,
+  "Gderived_abs_irreducible": true,
+  "order9": 95928796265538862080,
+  "kernel_rank_mod9": 21
+ },
+ "2": {
+  "dim": 6,
+  "charpolys_over_Z": [
+   "(x - 1)^2 * (x^2 - x + 1) * (x^2 + 1)",
+   "(x - 1)^2 * (x^2 - x + 1) * (x^2 + 1)",
+   "(x + 1)^2 * (x^2 + x + 1)^2"
+  ],
+  "order3": 24192,
+  "structure3": "PSU(3,3) : C4",
+  "contains_minus1": true,
+  "derived_order": 6048,
+  "derived_structure": "PSU(3,3)",
+  "End_G_dim_over_F3": 1,
+  "End_Gderived_dim_over_F3": 2,
+  "Gderived_abs_irreducible": false,
+  "order9": 84352288228992,
+  "kernel_rank_mod9": 20
+ }
+}

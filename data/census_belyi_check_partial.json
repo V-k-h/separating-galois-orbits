@@ -1,0 +1,236 @@
+{
+ "5T1-[5,5,5]-5-5-5-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 0 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 0 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 0 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "6T16-[6,6,5]-6-6-51-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.2
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T5-[7,7,3]-7-7-331-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.5
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.5
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.9
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.8
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,5,5]-7-511-511-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.4
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.3
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.4
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.2
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.2
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.5
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.1
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,7,3]-7-7-331-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.4
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.4
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.3
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.4
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ }
+}

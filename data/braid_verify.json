@@ -1,0 +1,262 @@
+[
+ {
+  "orbit": 0,
+  "dessin": 1,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 2,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 3,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 4,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 5,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 6,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 7,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 8,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 9,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 10,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 11,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 9170703360,
+    "order5": 457002000000000,
+    "structure3": "Sp6(3)",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 9170703360,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 12,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 24192,
+    "order5": 457002000000000,
+    "structure3": "PSU(3,3) : C4",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 24192,
+    "order5": 457002000000000
+   }
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 13,
+  "results": {
+   "0.3183098861837907": {
+    "order3": 24192,
+    "order5": 457002000000000,
+    "structure3": "PSU(3,3) : C4",
+    "irreducible3": true,
+    "abs_irreducible3": true,
+    "composition_dims3": [
+     6
+    ]
+   },
+   "1.1": {
+    "order3": 24192,
+    "order5": 457002000000000
+   }
+  }
+ }
+]

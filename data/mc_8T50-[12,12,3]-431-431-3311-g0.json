@@ -1,0 +1,704 @@
+[
+ {
+  "orbit": 0,
+  "dessin": 0,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 0,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 0,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 0,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 0,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 0,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 1,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 1,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 1,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 1,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 1,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 1,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 2,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 2,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 2,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 2,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 2,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 2,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 3,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 3,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 3,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 3,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 3,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 3,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 4,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 4,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 4,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 4,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 4,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 4,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 5,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 5,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 5,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 5,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 5,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 0,
+  "dessin": 5,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 0,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 0,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 0,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 0,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 0,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 0,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 1,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 1,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 1,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 1,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 1,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 1,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 2,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 2,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 2,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 2,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 2,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 2,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 3,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 3,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 3,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 3,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 3,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 3,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 4,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 4,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 4,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 4,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 4,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 1,
+  "dessin": 4,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 9170703360
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 0,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 0,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 0,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 0,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 0,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 0,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 1,
+  "point": "0:e4",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 1,
+  "point": "0:e3",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 1,
+  "point": "0:e1",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 1,
+  "point": "1:e3",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 1,
+  "point": "1:e1",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ },
+ {
+  "orbit": 2,
+  "dessin": 1,
+  "point": "1:e4",
+  "dim": 6,
+  "orders": {
+   "3": 24192
+  }
+ }
+]

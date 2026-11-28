@@ -1,0 +1,36 @@
+relevant C4 types: [(3, 2, 2, 2), (4, 2, 2, 1), (5, 2, 1, 1), (5, 4), (7, 2)] raw sizes: {(5, 2, 1, 1): 22320, (5, 4): 32580, (4, 2, 2, 1): 17700, (3, 2, 2, 2): 4860, (7, 2): 47760}
+9T33-[10,10,4]-522-522-42111-g0  split 0  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(3, 2, 2, 2): |Ni| = 63, 1 component(s): [deg 63, genus 0]
+     orbit 0 dessin 0: {(63, 0, 5): 1}
+     orbit 0 dessin 1: {(63, 0, 5): 1}
+     orbit 0 dessin 2: {(63, 0, 5): 1}
+     orbit 0 dessin 3: {(63, 0, 5): 1}
+     orbit 1 dessin 0: {(63, 0, 5): 1}
+     orbit 1 dessin 1: {(63, 0, 5): 1}
+9T33-[10,10,4]-522-522-42111-g0  split 0  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(4, 2, 2, 1): |Ni| = 262, 1 component(s): [deg 262, genus 11]
+     orbit 0 dessin 0: {(262, 11, 5): 1}
+     orbit 0 dessin 1: {(262, 11, 5): 1}
+     orbit 0 dessin 2: {(262, 11, 5): 1}
+     orbit 0 dessin 3: {(262, 11, 5): 1}
+     orbit 1 dessin 0: {(262, 11, 5): 1}
+     orbit 1 dessin 1: {(262, 11, 5): 1}
+9T33-[10,10,4]-522-522-42111-g0  split 0  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(5, 2, 1, 1): |Ni| = 368, 1 component(s): [deg 368, genus 22]
+     orbit 0 dessin 0: {(368, 22, 1): 2}
+     orbit 0 dessin 1: {(368, 22, 1): 2}
+     orbit 0 dessin 2: {(368, 22, 1): 2}
+     orbit 0 dessin 3: {(368, 22, 1): 2}
+     orbit 1 dessin 0: {(368, 22, 1): 2}
+     orbit 1 dessin 1: {(368, 22, 1): 2}
+9T33-[10,10,4]-522-522-42111-g0  split 0  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(5, 4): |Ni| = 800, 1 component(s): [deg 800, genus 102]
+     orbit 0 dessin 0: {(800, 102, 2): 2}
+     orbit 0 dessin 1: {(800, 102, 2): 2}
+     orbit 0 dessin 2: {(800, 102, 2): 2}
+     orbit 0 dessin 3: {(800, 102, 2): 2}
+     orbit 1 dessin 0: {(800, 102, 2): 2}
+     orbit 1 dessin 1: {(800, 102, 2): 2}
+9T33-[10,10,4]-522-522-42111-g0  split 0  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(7, 2): |Ni| = 1001, 1 component(s): [deg 1001, genus 145]
+     orbit 0 dessin 0: {(1001, 145, 10): 2}
+     orbit 0 dessin 1: {(1001, 145, 10): 2}
+     orbit 0 dessin 2: {(1001, 145, 10): 2}
+     orbit 0 dessin 3: {(1001, 145, 10): 2}
+     orbit 1 dessin 0: {(1001, 145, 10): 2}
+     orbit 1 dessin 1: {(1001, 145, 10): 2}

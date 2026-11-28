@@ -1,0 +1,9 @@
+7T7-[10,10,3]-52-52-331-g1: pullbacks along the realisations of j/j': [('j', (('0', 1), ('0', 3), ('1', 1)), 2, 0), ('j', (('0', 3), ('0', 1), ('1', 1)), 1, 0), ("j'", (('1', 1), ('1', 3), ('0', 1)), 2, 0), ("j'", (('1', 3), ('1', 1), ('0', 1)), 1, 0)]
+8T49-[6,6,3]-62-62-3311-g1: pullbacks along the realisations of i: none
+transitive (2,3,7)-pairs in S_7 (a fixed per cycle type): {((2, 2, 1, 1, 1), (3, 3, 1), (7,), 168): 96}
+so every degree-7 dessin over Delta(2,3,7) has monodromy PSL(2,7), and 7T6-7_7_3.3.1 (group A_7) is not a pullback over Delta(2,3,7)
+Lemma lem:scott, n = 8, j = 2 (d_2 = 20): max term 9 (order 2), 14 (order 4), 16 (type 6.2); sum 39 < 40
+  pairs (x, z), x of order 2, z of type 6.2, xz of order 4: group orders {72: 12, 192: 24, 120: 6, 240: 6, 48: 24, 1152: 36}
+Lemma lem:scott, n = 7, j = 3 (d_3 = 14): terms [6, 8, 12] for types 2.2.1.1.1, 3.3.1, 7; sum 26 < 28
+passport ((2, 2, 2, 1), (3, 3, 1), (5, 2)): 1 class(es) of pairs, group orders [5040]
+passport ((2, 2), (3, 1), (3, 1)): 1 class(es) of pairs, group orders [12]

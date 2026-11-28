@@ -1,0 +1,28 @@
+9T34-[20,4,6]-54-42111-3222-g0 orbit 0 (size 4) point 0:e4: Sp_8 image orders {'3': 131569513308979200, '5': 13946558535000000000000000} full={'3': True, '5': True} checks_ok=True
+9T34-[20,4,6]-54-42111-3222-g0 orbit 0 (size 4) point 0:e5: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[20,4,6]-54-42111-3222-g0 orbit 0 (size 4) point 1:e2: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[20,4,6]-54-42111-3222-g0 orbit 0 (size 4) point 1:e4: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[20,4,6]-54-42111-3222-g0 orbit 0 (size 4) point oo:e3: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+    tracking failed at point 1:e2: step size underflow
+9T34-[20,4,6]-54-42111-3222-g0 orbit 1 (size 2) point 0:e4: Sp_8 image orders {'3': 131569513308979200, '5': 13946558535000000000000000} full={'3': True, '5': True} checks_ok=True
+9T34-[20,4,6]-54-42111-3222-g0 orbit 1 (size 2) point 0:e5: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[20,4,6]-54-42111-3222-g0 orbit 1 (size 2) point 1:e4: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[20,4,6]-54-42111-3222-g0 orbit 1 (size 2) point oo:e3: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[7,14,4]-711-72-411111-g0 orbit 0 (size 1) point 0:e7: Sp_8 image orders {'3': 131569513308979200, '5': 13946558535000000000000000} full={'3': True, '5': True} checks_ok=True
+9T34-[7,14,4]-711-72-411111-g0 orbit 0 (size 1) point 1:e2: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[7,14,4]-711-72-411111-g0 orbit 0 (size 1) point 1:e7: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[7,14,4]-711-72-411111-g0 orbit 0 (size 1) point oo:e4: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[7,14,4]-711-72-411111-g0 orbit 1 (size 1) point 0:e7: Sp_8 image orders {'3': 131569513308979200, '5': 13946558535000000000000000} full={'3': True, '5': True} checks_ok=True
+9T34-[7,14,4]-711-72-411111-g0 orbit 1 (size 1) point 1:e2: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[7,14,4]-711-72-411111-g0 orbit 1 (size 1) point 1:e7: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[7,14,4]-711-72-411111-g0 orbit 1 (size 1) point oo:e4: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 0 (size 1) point 0:e8: Sp_8 image orders {'3': 131569513308979200, '5': 13946558535000000000000000} full={'3': True, '5': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 0 (size 1) point 0:e1: Sp_8 image orders {'3': 40112656496640} full={'3': False} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 0 (size 1) point 1:e3: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 0 (size 1) point oo:e3: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 0 (size 1) point oo:e6: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 1 (size 1) point 0:e1: Sp_8 image orders {'3': 40112656496640, '5': 13946558535000000000000000} full={'3': False, '5': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 1 (size 1) point 0:e8: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 1 (size 1) point 1:e3: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 1 (size 1) point oo:e3: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True
+9T34-[8,3,6]-81-3111111-63-g0 orbit 1 (size 1) point oo:e6: Sp_8 image orders {'3': 131569513308979200} full={'3': True} checks_ok=True

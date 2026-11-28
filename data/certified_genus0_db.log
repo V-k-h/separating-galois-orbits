@@ -1,0 +1,7 @@
+8T49-[15,4,4]-53-4211-4211-g0: orbits [1, 14], proved by ['A', 'B'] (maps [12, 1]); partition proved: True
+8T49-[15,6,6]-53-3221-3221-g0: orbits [1, 8], proved by ['A', 'A'] (maps [9, 1]); partition proved: True
+8T49-[7,6,6]-71-3221-3221-g0: orbits [1, 16], proved by ['A', 'A'] (maps [15, 1]); partition proved: True
+8T50-[10,10,6]-521-521-3221-g0: orbits [1, 22], proved by ['A', 'A'] (maps [2, 1]); partition proved: True
+8T50-[5,10,10]-5111-521-521-g0: orbits [8, 3], proved by ['A', 'A'] (maps [1, 3]); partition proved: True
+9T34-[8,3,6]-81-3111111-63-g0: orbits [1, 1], proved by ['A', 'A'] (maps [1, 2]); partition proved: True
+orbit partition proved for 6 of the 6 passports

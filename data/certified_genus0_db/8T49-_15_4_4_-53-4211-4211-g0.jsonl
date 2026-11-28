@@ -1,0 +1,15 @@
+{"map": 12, "embedding": 0, "triple": [0, 0], "error": null, "seconds": 59.2}
+{"map": 1, "embedding": 0, "triple": [1, 13], "error": null, "seconds": 1358.8}
+{"map": 1, "embedding": 1, "triple": [1, 5], "error": null, "seconds": 484.0}
+{"map": 1, "embedding": 2, "triple": [1, 6], "error": null, "seconds": 481.1}
+{"map": 1, "embedding": 3, "triple": [1, 0], "error": null, "seconds": 175.3}
+{"map": 1, "embedding": 4, "triple": [1, 1], "error": null, "seconds": 181.5}
+{"map": 1, "embedding": 5, "triple": [1, 10], "error": null, "seconds": 47.6}
+{"map": 1, "embedding": 6, "triple": [1, 11], "error": null, "seconds": 49.0}
+{"map": 1, "embedding": 7, "triple": [1, 8], "error": null, "seconds": 170.6}
+{"map": 1, "embedding": 8, "triple": [1, 9], "error": null, "seconds": 169.8}
+{"map": 1, "embedding": 9, "triple": null, "error": "step size underflow at s = 0.508826 on g1", "seconds": 2710.9}
+{"map": 1, "embedding": 10, "triple": null, "error": "step size underflow at s = 0.473219 on g1", "seconds": 3496.6}
+{"map": 1, "embedding": 11, "triple": [1, 7], "error": null, "seconds": 45.5}
+{"map": 1, "embedding": 12, "triple": [1, 2], "error": null, "seconds": 42.4}
+{"map": 1, "embedding": 13, "triple": [1, 12], "error": null, "seconds": 456.6}

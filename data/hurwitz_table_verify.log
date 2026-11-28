@@ -1,0 +1,8 @@
+row 1 8T50-[10,10,3]-521-521-3311-g0 split 0 g_lambda (4, 1, 1, 1, 1) g' (2, 2, 2, 2): transitive Nielsen class 260; per-dessin invariants AGREE WITH the Fir log; constant on orbits and distinct between them: False
+row 9 7T7-[5,12,12]-511-43-43-g1 split 0 g_lambda (4, 1, 1, 1) g' (4, 1, 1, 1): transitive Nielsen class 696; per-dessin invariants AGREE WITH the Fir log; constant on orbits and distinct between them: True
+row 10 7T7-[6,6,5]-61-61-511-g1 split oo g_lambda (4, 1, 1, 1) g' (4, 1, 1, 1): transitive Nielsen class 1984; per-dessin invariants AGREE WITH the Fir log; constant on orbits and distinct between them: True
+row 11 7T7-[7,4,10]-7-4111-52-g1 split 0 g_lambda (4, 1, 1, 1) g' (4, 1, 1, 1): transitive Nielsen class 300; per-dessin invariants AGREE WITH the Fir log; constant on orbits and distinct between them: True
+row 12 8T50-[8,4,4]-8-41111-44-g1 split 0 g_lambda (4, 1, 1, 1, 1) g' (2, 2, 2, 2): transitive Nielsen class 43; per-dessin invariants AGREE WITH the Fir log; constant on orbits and distinct between them: True
+row 13 8T50-[8,4,6]-8-41111-62-g1 split 0 g_lambda (4, 1, 1, 1, 1) g' (2, 2, 2, 2): transitive Nielsen class 67; per-dessin invariants AGREE WITH the Fir log; constant on orbits and distinct between them: True
+row 14 7T6-[7,7,6]-7-7-322-g2 split oo g_lambda (2, 2, 1, 1, 1) g' (2, 2, 1, 1, 1): transitive Nielsen class 511; per-dessin invariants AGREE WITH the Fir log; constant on orbits and distinct between them: True
+all agree: True

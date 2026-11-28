@@ -1,0 +1,103 @@
+valencies (1, 2, 3) n 6 ambient S_n even petals 1 gcd 1 dim 8
+J values: [[(0, 0, -1)], [(0, 0, 1)]]
+counts {'[(0, 0, -1)]': 1, '[(0, 0, 1)]': 1} | J determined by and determines sgn(pi): True
+  u=5 chi=+1 A_u(J+) OK
+  u=7 chi=-1 A_u(J+) OK
+  u=11 chi=-1 A_u(J+) OK
+RESULT (1, 2, 3) partition_ok True galois_ok True
+valencies (1, 2, 4) n 7 ambient A_n even petals 2 gcd 1 dim 8
+J values: [[(0, -1, -1), (0, 1, 1)], [(0, -1, 1), (0, 1, -1)]]
+counts {'[(0, -1, -1), (0, 1, 1)]': 1, '[(0, -1, 1), (0, 1, -1)]': 1} | J determined by and determines sgn(pi): True
+  u=5 chi=+1 A_u(J+) OK
+  u=11 chi=-1 A_u(J+) OK
+  u=13 chi=+1 A_u(J+) OK
+  u=17 chi=-1 A_u(J+) OK
+  u=19 chi=+1 A_u(J+) OK
+  u=23 chi=+1 A_u(J+) OK
+  u=25 chi=+1 A_u(J+) OK
+  u=29 chi=-1 A_u(J+) OK
+  u=31 chi=-1 A_u(J+) OK
+  u=37 chi=-1 A_u(J+) OK
+  u=41 chi=-1 A_u(J+) OK
+  u=43 chi=-1 A_u(J+) OK
+RESULT (1, 2, 4) partition_ok True galois_ok True
+valencies (2, 3, 4) n 9 ambient A_n even petals 2 gcd 1 dim 16
+J values: [[(0, -1, -1), (0, 1, 1)], [(0, -1, 1), (0, 1, -1)]]
+counts {'[(0, -1, -1), (0, 1, 1)]': 1, '[(0, -1, 1), (0, 1, -1)]': 1} | J determined by and determines sgn(pi): True
+  u=5 chi=+1 A_u(J+) OK
+  u=7 chi=+1 A_u(J+) OK
+  u=11 chi=+1 A_u(J+) OK
+  u=13 chi=-1 A_u(J+) OK
+  u=17 chi=-1 A_u(J+) OK
+  u=19 chi=-1 A_u(J+) OK
+  u=23 chi=-1 A_u(J+) OK
+  u=25 chi=+1 A_u(J+) OK
+  u=29 chi=+1 A_u(J+) OK
+  u=31 chi=+1 A_u(J+) OK
+  u=35 chi=+1 A_u(J+) OK
+  u=37 chi=-1 A_u(J+) OK
+RESULT (2, 3, 4) partition_ok True galois_ok True
+valencies (1, 3, 5) n 9 ambient A_n even petals 0 gcd 1 dim 16
+J values: [[(-1, 1, -1), (1, -1, -1)], [(-1, -1, -1), (1, 1, -1)]]
+counts {'[(-1, 1, -1), (1, -1, -1)]': 1, '[(-1, -1, -1), (1, 1, -1)]': 1} | J determined by and determines sgn(pi): True
+  u=7 chi=-1 A_u(J+) OK
+  u=11 chi=-1 A_u(J+) OK
+  u=13 chi=-1 A_u(J+) OK
+  u=17 chi=+1 A_u(J+) OK
+  u=19 chi=+1 A_u(J+) OK
+  u=23 chi=+1 A_u(J+) OK
+  u=29 chi=-1 A_u(J+) OK
+  u=31 chi=+1 A_u(J+) OK
+  u=37 chi=-1 A_u(J+) OK
+  u=41 chi=-1 A_u(J+) OK
+  u=43 chi=-1 A_u(J+) OK
+  u=47 chi=+1 A_u(J+) OK
+RESULT (1, 3, 5) partition_ok True galois_ok True
+valencies (2, 5, 9) n 16 ambient S_n even petals 1 gcd 1 dim 256
+J values: [[(0, 0, -1)], [(0, 0, 1)]]
+counts {'[(0, 0, -1)]': 1, '[(0, 0, 1)]': 1} | J determined by and determines sgn(pi): True
+  u=7 chi=+1 A_u(J+) OK
+  u=11 chi=+1 A_u(J+) OK
+  u=13 chi=+1 A_u(J+) OK
+  u=17 chi=-1 A_u(J+) OK
+  u=19 chi=+1 A_u(J+) OK
+  u=23 chi=+1 A_u(J+) OK
+  u=29 chi=-1 A_u(J+) OK
+  u=31 chi=-1 A_u(J+) OK
+  u=37 chi=+1 A_u(J+) OK
+  u=41 chi=+1 A_u(J+) OK
+  u=43 chi=-1 A_u(J+) OK
+  u=47 chi=+1 A_u(J+) OK
+RESULT (2, 5, 9) partition_ok True galois_ok True
+valencies (1, 2, 3, 4, 5, 6, 7) n 28 ambient S_n even petals 3 gcd 1 dim 16384
+J values: [[(0, 0, -1)], [(0, 0, 1)]]
+counts {'[(0, 0, -1)]': 360, '[(0, 0, 1)]': 360} | J determined by and determines sgn(pi): True
+  u=11 chi=-1 A_u(J+) OK
+  u=13 chi=-1 A_u(J+) OK
+  u=17 chi=-1 A_u(J+) OK
+  u=19 chi=-1 A_u(J+) OK
+  u=23 chi=+1 A_u(J+) OK
+  u=29 chi=+1 A_u(J+) OK
+  u=31 chi=-1 A_u(J+) OK
+  u=37 chi=-1 A_u(J+) OK
+  u=41 chi=+1 A_u(J+) OK
+  u=43 chi=+1 A_u(J+) OK
+  u=47 chi=+1 A_u(J+) OK
+  u=53 chi=-1 A_u(J+) OK
+RESULT (1, 2, 3, 4, 5, 6, 7) partition_ok True galois_ok True
+valencies (1, 2, 3, 4, 5, 6, 8) n 29 ambient A_n even petals 4 gcd 1 dim 16384
+J values: [[(0, -1, -1), (0, 1, 1)], [(0, -1, 1), (0, 1, -1)]]
+counts {'[(0, -1, -1), (0, 1, 1)]': 360, '[(0, -1, 1), (0, 1, -1)]': 360} | J determined by and determines sgn(pi): True
+  u=11 chi=-1 A_u(J+) OK
+  u=13 chi=+1 A_u(J+) OK
+  u=17 chi=+1 A_u(J+) OK
+  u=19 chi=-1 A_u(J+) OK
+  u=23 chi=+1 A_u(J+) OK
+  u=31 chi=+1 A_u(J+) OK
+  u=37 chi=-1 A_u(J+) OK
+  u=41 chi=-1 A_u(J+) OK
+  u=43 chi=+1 A_u(J+) OK
+  u=47 chi=-1 A_u(J+) OK
+  u=53 chi=+1 A_u(J+) OK
+  u=59 chi=+1 A_u(J+) OK
+RESULT (1, 2, 3, 4, 5, 6, 8) partition_ok True galois_ok True

@@ -1,0 +1,4 @@
+9T34-[8,3,6]-81-3111111-63-g0 map 1 embedding 0 -> (0, 0)  444s
+9T34-[8,3,6]-81-3111111-63-g0 map 2 embedding 0 -> (1, 0)  46s
+9T34-[8,3,6]-81-3111111-63-g0 orbits [(1, 'A', 1), (1, 'A', 2)] partition proved: True
+orbit partition proved for 1 of the 6 passports

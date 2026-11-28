@@ -1,0 +1,15 @@
+ab = [(1, 3), (2, 5, 4, 6)]
+S6 |G| = 720 types [[6], [6], [4, 2]] genus 2 p 2 #unramified chars 16
+     ('T', 183, 720) x 1
+     ('T', 219, 1440) x 2
+     ('T', 285, 23040) x 12
+     ('intrans', 720, 2) x 1
+A5 |G| = 60 types [[5], [5], [5]] genus 2 p 3 #unramified chars 81
+     ('T', 5, 60) x 2
+     ('T', 53, 4860) x 78
+     ('intrans', 60, 3) x 1
+A6 |G| = 360 types [[5, 1], [5, 1], [4, 2]] genus 1 p 3 #unramified chars 9
+     ('T', 262, 1080) x 2
+     ('T', 791, 87480) x 6
+     ('intrans', 360, 3) x 1
+rerun-done

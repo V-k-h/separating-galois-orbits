@@ -1,0 +1,37 @@
+relevant C4 types: [(2, 2, 1, 1, 1, 1, 1), (2, 2, 2, 2, 1), (3, 2, 2, 1, 1), (4, 2, 1, 1, 1)] raw sizes: {(2, 2, 1, 1, 1, 1, 1): 1404, (3, 2, 2, 1, 1): 27210, (2, 2, 2, 2, 1): 3435, (4, 2, 1, 1, 1): 27450}
+9T34-[15,20,2]-531-54-222111-g0  split oo  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(2, 2, 1, 1, 1, 1, 1): |Ni| = 82, 1 component(s): [deg 82, genus 3]
+     orbit 0 dessin 0: {(82, 3, 1): 3}
+     orbit 1 dessin 0: {(82, 3, 1): 3}
+     orbit 1 dessin 1: {(82, 3, 1): 3}
+     orbit 1 dessin 2: {(82, 3, 1): 3}
+     orbit 1 dessin 3: {(82, 3, 1): 3}
+     orbit 1 dessin 4: {(82, 3, 1): 3}
+     orbit 1 dessin 5: {(82, 3, 1): 3}
+     orbit 1 dessin 6: {(82, 3, 1): 3}
+9T34-[15,20,2]-531-54-222111-g0  split oo  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(2, 2, 2, 2, 1): |Ni| = 226, 1 component(s): [deg 226, genus 11]
+     orbit 0 dessin 0: {(226, 11, 1): 3}
+     orbit 1 dessin 0: {(226, 11, 1): 3}
+     orbit 1 dessin 1: {(226, 11, 1): 3}
+     orbit 1 dessin 2: {(226, 11, 1): 3}
+     orbit 1 dessin 3: {(226, 11, 1): 3}
+     orbit 1 dessin 4: {(226, 11, 1): 3}
+     orbit 1 dessin 5: {(226, 11, 1): 3}
+     orbit 1 dessin 6: {(226, 11, 1): 3}
+9T34-[15,20,2]-531-54-222111-g0  split oo  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(3, 2, 2, 1, 1): |Ni| = 1786, 1 component(s): [deg 1786, genus 238]
+     orbit 0 dessin 0: {(1786, 238, 2): 9}
+     orbit 1 dessin 0: {(1786, 238, 2): 9}
+     orbit 1 dessin 1: {(1786, 238, 2): 9}
+     orbit 1 dessin 2: {(1786, 238, 2): 9}
+     orbit 1 dessin 3: {(1786, 238, 2): 9}
+     orbit 1 dessin 4: {(1786, 238, 2): 9}
+     orbit 1 dessin 5: {(1786, 238, 2): 9}
+     orbit 1 dessin 6: {(1786, 238, 2): 9}
+9T34-[15,20,2]-531-54-222111-g0  split oo  C3=(2, 1, 1, 1, 1, 1, 1, 1)  C4=(4, 2, 1, 1, 1): |Ni| = 1796, 1 component(s): [deg 1796, genus 265]
+     orbit 0 dessin 0: {(1796, 265, 2): 6}
+     orbit 1 dessin 0: {(1796, 265, 2): 6}
+     orbit 1 dessin 1: {(1796, 265, 2): 6}
+     orbit 1 dessin 2: {(1796, 265, 2): 6}
+     orbit 1 dessin 3: {(1796, 265, 2): 6}
+     orbit 1 dessin 4: {(1796, 265, 2): 6}
+     orbit 1 dessin 5: {(1796, 265, 2): 6}
+     orbit 1 dessin 6: {(1796, 265, 2): 6}

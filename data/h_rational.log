@@ -1,0 +1,7 @@
+stored 6T8 map f = (-27/16) * (x - 3/2)^-2 * x^-2 * (x + 3/2)^-2 * (x^2 - 2)
+f == -27(x^2-2)/(x^2(2x-3)^2(2x+3)^2): True
+H(sqrt2 -> 0, oo -> 1, -sqrt2 -> oo) equals the claimed H: True ; the other assignment gives the same map: True
+H == T o W5 o L: True
+recursion of H certified exactly (peripheral certificate): True
+8T46-[8,6,4]-8-3221-422-g1 orbit 0 size 1 composite monodromy orders [10871635968]
+8T46-[8,6,4]-8-3221-422-g1 orbit 1 size 2 composite monodromy orders [169869312, 169869312]

@@ -1,0 +1,4856 @@
+{
+ "5T1-[5,5,5]-5-5-5-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 0 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 0 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 0 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "5T4-[5,5,3]-5-5-311-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "6T12-[5,5,3]-51-51-33-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 1 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "6T15-[5,4,4]-51-42-42-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.2
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.8
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.4
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.8
+   }
+  ],
+  "all_belyi": true
+ },
+ "6T15-[5,5,4]-51-51-42-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.6
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.1
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.5
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.6
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.2
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.2
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.1
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.7
+   }
+  ],
+  "all_belyi": true
+ },
+ "6T15-[5,5,5]-51-51-51-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.9
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.3
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.3
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "6T16-[5,6,6]-51-321-321-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 8 points (Belyi iff 8)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 8 points (Belyi iff 8)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 8 points (Belyi iff 8)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 8 points (Belyi iff 8)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 8 points (Belyi iff 8)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 8 points (Belyi iff 8)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 8 points (Belyi iff 8)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "6T16-[6,6,5]-6-6-51-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.6
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.5
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.5
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.5
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.6
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 3 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.6
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T5-[7,7,3]-7-7-331-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.8
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.7
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.2
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 1.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[4,4,6]-421-421-322-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[5,4,4]-511-421-421-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[5,4,6]-511-421-322-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[5,6,5]-511-322-511-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,4,4]-7-421-421-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.4
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 36.8
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 10.1
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 16.6
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 17.3
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 16.7
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.9
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 16.2
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.7
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.8
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.6
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 16.7
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.7
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.7
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.5
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.6
+   },
+   {
+    "map": 17,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.5
+   },
+   {
+    "map": 18,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.8
+   },
+   {
+    "map": 19,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.5
+   },
+   {
+    "map": 20,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.4
+   },
+   {
+    "map": 21,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 16.0
+   },
+   {
+    "map": 22,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.4
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,4,5]-7-421-511-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 49.9
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 41.8
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 41.8
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 42.4
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 42.1
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.9
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 42.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 42.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.5
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 41.8
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.5
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 42.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.5
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 42.3
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.4
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.5
+   },
+   {
+    "map": 17,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 40.7
+   },
+   {
+    "map": 18,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 42.1
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,4,6]-7-421-322-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.2
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.5
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.1
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.1
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.1
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,5,3]-7-511-331-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.5
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.5
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.5
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.3
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.5
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.2
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.2
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,5,5]-7-511-511-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 6.6
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.4
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.5
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.2
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 7.4
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.2
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.4
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 7.4
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.4
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.4
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.4
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.4
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,5,6]-7-511-322-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 19.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.4
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,7,2]-7-7-22111-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 6.2
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 6.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,7,3]-7-7-31111-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.3
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.1
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.3
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.3
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,7,3]-7-7-331-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.3
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.2
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.2
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.1
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.1
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T6-[7,7,6]-7-7-322-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 1 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.9
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.3
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.8
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.3
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[10,10,3]-52-52-331-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.4
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 56.4
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 56.6
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.4
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 56.4
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[10,10,5]-52-52-511-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 23.2
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 221.1
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 217.1
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 217.4
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 217.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 217.5
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.3
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 217.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 23.2
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 23.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[10,10,6]-52-52-322-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.8
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.6
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 35.6
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 35.5
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[12,12,3]-43-43-331-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 122.8
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 194.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.9
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 122.9
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[5,12,12]-511-43-43-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 6.6
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 6.5
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 6.5
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 6.5
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 10.9
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 24.3
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 24.8
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[6,6,3]-61-61-331-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.8
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.5
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.2
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.4
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.4
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.4
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.1
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[6,6,5]-61-61-511-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 89.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 69.9
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 69.9
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 69.8
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 70.1
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 69.9
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.4
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.3
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.3
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 70.1
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.2
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.3
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 70.3
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 69.9
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.3
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 69.8
+   },
+   {
+    "map": 17,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 69.8
+   },
+   {
+    "map": 18,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 69.8
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[6,6,6]-61-61-322-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 49.6
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.4
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.6
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.5
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.4
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.4
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.3
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.3
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.9
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.9
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.9
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.3
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 37.3
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[7,12,12]-7-43-43-g2": {
+  "genus": 2,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 3.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.8
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.9
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.1
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.9
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.8
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.9
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[7,4,10]-7-4111-52-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.7
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.4
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.4
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.9
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.4
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.5
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.4
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 2.9
+   }
+  ],
+  "all_belyi": true
+ },
+ "7T7-[7,6,6]-7-3211-3211-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 9 points (Belyi iff 9)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T33-[6,6,3]-62-62-3311-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 1 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T37-[7,7,3]-71-71-3311-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T42-[6,6,3]-62-62-3311-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 31.8
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 39.9
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 40.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 31.9
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 31.9
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T46-[4,4,6]-422-422-3221-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T46-[8,6,4]-8-3221-422-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.8
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 5.8
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T48-[7,3,4]-71-3311-44-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.9
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.9
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 16.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 15.9
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 17.6
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 17.5
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 17.7
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 17.5
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T48-[7,4,4]-71-4211-44-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 13.6
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 13.5
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 13.5
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 13.6
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.9
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.9
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.9
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 9.9
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T48-[7,7,3]-71-71-3311-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.2
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.2
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 1 factors of disc*lead outside {0,1} checked",
+    "seconds": 8.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 10.3
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 10.3
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 0 and 1 factors of disc*lead outside {0,1} checked",
+    "seconds": 8.1
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.2
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T49-[15,15,2]-53-53-221111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T49-[15,4,4]-53-4211-4211-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T49-[15,6,6]-53-3221-3221-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T49-[5,5,15]-5111-5111-53-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T49-[6,6,3]-62-62-3311-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 55.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 55.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 140.2
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 140.3
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 140.3
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T49-[7,6,6]-71-3221-3221-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 17,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T50-[10,10,3]-521-521-3311-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T50-[10,10,6]-521-521-3221-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 17,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 18,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 19,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 20,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 21,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 22,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   },
+   {
+    "map": 23,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.1
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T50-[12,12,3]-431-431-3311-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T50-[5,10,10]-5111-521-521-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T50-[6,6,6]-611-611-3221-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 10 points (Belyi iff 10)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T50-[8,4,4]-8-41111-44-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.9
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.8
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.7
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 11.7
+   }
+  ],
+  "all_belyi": true
+ },
+ "8T50-[8,4,6]-8-41111-62-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 39.2
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 39.1
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.3
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 38.8
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 38.7
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 38.8
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 38.7
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 18.1
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 38.7
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T23-[6,6,6]-621-621-621-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.5
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 12.4
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.2
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 4.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T25-[9,9,2]-9-9-2211111-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.2
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T27-[7,7,2]-711-711-22221-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T27-[7,7,3]-711-711-333-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.2
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 2 and 3 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.4
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.2
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T29-[9,4,4]-9-4221-4221-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 28.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 25.8
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 25.8
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 26.1
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 25.7
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 25.7
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 25.8
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 25.7
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T29-[9,4,6]-9-4221-3222-g1": {
+  "genus": 1,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.2
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "charts x, 1/x: 1 and 2 factors of disc*lead outside {0,1} checked",
+    "seconds": 0.1
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T32-[9,3,3]-9-33111-33111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[10,10,4]-522-522-42111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[10,10,6]-522-522-32211-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[12,12,3]-432-432-33111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[15,15,2]-531-531-22221-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[15,15,3]-531-531-33111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[15,15,5]-531-531-51111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[5,12,12]-51111-432-432-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[6,4,4]-32211-441-441-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[6,6,3]-621-621-33111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[6,6,5]-621-621-51111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T33-[9,4,4]-9-42111-42111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[10,10,3]-5211-5211-333-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[10,12,6]-5211-432-3222-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[10,4,4]-522-4221-4221-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[10,6,6]-522-3321-3321-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[14,12,2]-72-432-222111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[14,3,6]-72-33111-3222-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[15,20,2]-531-54-222111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[20,10,2]-54-522-222111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[20,4,6]-54-42111-3222-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[4,4,4]-4221-4221-441-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[6,10,6]-6111-522-6111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[6,6,4]-3321-3321-441-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 7,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 8,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 9,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 10,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 11,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 12,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 13,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 14,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 15,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 16,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[7,14,2]-711-72-222111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 3,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 4,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 5,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 6,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[7,14,4]-711-72-411111-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ },
+ "9T34-[8,3,6]-81-3111111-63-g0": {
+  "genus": 0,
+  "maps": [
+   {
+    "map": 1,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   },
+   {
+    "map": 2,
+    "belyi": true,
+    "detail": "fibres over 0, 1, oo have 11 points (Belyi iff 11)",
+    "seconds": 0.0
+   }
+  ],
+  "all_belyi": true
+ }
+}

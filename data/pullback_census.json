@@ -1,0 +1,1437 @@
+{
+ "hyperbolic": 948,
+ "lemma_applies": 860,
+ "with_non_mobius_candidate": 31,
+ "with_live_candidate": 25,
+ "other_with_candidate": 5,
+ "other_with_live_candidate": 5,
+ "passports": [
+  {
+   "passport": "5T5-[6,6,3]-32-32-311-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      6
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "6T14-[5,4,4]-51-411-411-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      5
+     ],
+     "k": 6,
+     "profile": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       4,
+       1,
+       1
+      ],
+      [
+       5,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      120
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "7T6-[5,5,3]-511-511-331-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      10
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 0,
+     "group_orders": [],
+     "realisable": false,
+     "galois": false
+    }
+   ],
+   "open_candidates": 0
+  },
+  {
+   "passport": "7T6-[5,5,5]-511-511-511-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      10
+     ],
+     "k": 6,
+     "profile": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": true
+    }
+   ],
+   "open_candidates": 0
+  },
+  {
+   "passport": "7T6-[6,6,3]-322-322-331-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      12
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 0,
+     "group_orders": [],
+     "realisable": false,
+     "galois": false
+    }
+   ],
+   "open_candidates": 0
+  },
+  {
+   "passport": "7T6-[6,6,6]-322-322-322-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      12
+     ],
+     "k": 6,
+     "profile": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": true
+    }
+   ],
+   "open_candidates": 0
+  },
+  {
+   "passport": "7T7-[12,12,3]-43-43-31111-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      12
+     ],
+     "k": 6,
+     "profile": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      24
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "7T7-[12,2,6]-43-2221-322-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      12
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "7T7-[4,12,3]-4111-43-331-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      12
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      12
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "7T7-[4,12,6]-4111-43-322-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      12
+     ],
+     "k": 6,
+     "profile": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       2,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 0,
+     "group_orders": [],
+     "realisable": false,
+     "galois": false
+    }
+   ],
+   "open_candidates": 0
+  },
+  {
+   "passport": "7T7-[5,10,2]-511-52-2221-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      10
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T36-[7,3,3]-71-3311-3311-g0",
+   "lemma_applies": false,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      7
+     ],
+     "k": 8,
+     "profile": [
+      [
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3,
+       1,
+       1
+      ],
+      [
+       7,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      168
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T37-[7,3,3]-71-3311-3311-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      7
+     ],
+     "k": 8,
+     "profile": [
+      [
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3,
+       1,
+       1
+      ],
+      [
+       7,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      168
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T38-[6,6,3]-332-332-3311-g0",
+   "lemma_applies": false,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      6
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T38-[6,6,3]-611-611-3311-g0",
+   "lemma_applies": false,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      6
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T43-[6,6,3]-611-611-3311-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      6
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T49-[5,15,3]-5111-53-3311-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      15
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      12
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T50-[12,12,6]-431-431-3221-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      12
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T50-[5,10,10]-5111-521-521-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      10
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T50-[6,6,3]-332-332-3311-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      6
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "8T50-[6,6,3]-611-611-3311-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      6
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T19-[8,2,4]-81-222111-441-g0",
+   "lemma_applies": false,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      8
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T27-[7,7,2]-711-711-22221-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      7
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "1/7",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    },
+    {
+     "n": [
+      2,
+      3,
+      7
+     ],
+     "k": 9,
+     "profile": [
+      [
+       2,
+       2,
+       2,
+       2,
+       1
+      ],
+      [
+       3,
+       3,
+       3
+      ],
+      [
+       7,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      504
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 2
+  },
+  {
+   "passport": "9T30-[12,4,3]-432-42111-333-g0",
+   "lemma_applies": false,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      12
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      12
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T32-[6,6,3]-621-621-33111-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      6
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T33-[10,10,5]-522-522-51111-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      10
+     ],
+     "k": 6,
+     "profile": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       1,
+       1
+      ]
+     ],
+     "deficit": "1/5",
+     "realisations": 1,
+     "group_orders": [
+      24
+     ],
+     "realisable": true,
+     "galois": false
+    },
+    {
+     "n": [
+      2,
+      3,
+      10
+     ],
+     "k": 6,
+     "profile": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       2,
+       1
+      ]
+     ],
+     "deficit": "1/5",
+     "realisations": 0,
+     "group_orders": [],
+     "realisable": false,
+     "galois": false
+    },
+    {
+     "n": [
+      2,
+      4,
+      10
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 2
+  },
+  {
+   "passport": "9T33-[12,12,6]-432-432-32211-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      12
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T33-[15,15,2]-531-531-22221-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      15
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "1/15",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T33-[15,15,5]-531-531-51111-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      15
+     ],
+     "k": 6,
+     "profile": [
+      [
+       2,
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       2,
+       1
+      ]
+     ],
+     "deficit": "1/15",
+     "realisations": 0,
+     "group_orders": [],
+     "realisable": false,
+     "galois": false
+    }
+   ],
+   "open_candidates": 0
+  },
+  {
+   "passport": "9T33-[4,12,3]-42111-432-333-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      12
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      12
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T33-[5,15,3]-51111-531-333-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      15
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      12
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T33-[6,6,3]-621-621-33111-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      4,
+      6
+     ],
+     "k": 4,
+     "profile": [
+      [
+       2,
+       2
+      ],
+      [
+       4
+      ],
+      [
+       2,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      8
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T33-[7,7,2]-711-711-22221-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      7
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "1/7",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    },
+    {
+     "n": [
+      2,
+      3,
+      7
+     ],
+     "k": 9,
+     "profile": [
+      [
+       2,
+       2,
+       2,
+       2,
+       1
+      ],
+      [
+       3,
+       3,
+       3
+      ],
+      [
+       7,
+       1,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      504
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 2
+  },
+  {
+   "passport": "9T34-[20,10,2]-54-522-222111-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      20
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T34-[7,14,2]-711-72-222111-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      14
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  },
+  {
+   "passport": "9T34-[8,2,4]-81-222111-441-g0",
+   "lemma_applies": true,
+   "candidates": [
+    {
+     "n": [
+      2,
+      3,
+      8
+     ],
+     "k": 3,
+     "profile": [
+      [
+       2,
+       1
+      ],
+      [
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "deficit": "0",
+     "realisations": 1,
+     "group_orders": [
+      6
+     ],
+     "realisable": true,
+     "galois": false
+    }
+   ],
+   "open_candidates": 1
+  }
+ ]
+}

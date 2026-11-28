@@ -1,0 +1,36 @@
+6T12 c' < c: 0
+6T12 c' > c: 0
+6T12 formula fails: 0
+6T12 records: 432
+6T14 c' < c: 0
+6T14 c' > c: 0
+6T14 formula fails: 0
+6T14 records: 864
+6T15 c' < c: 192
+6T15 c' > c: 0
+6T15 formula fails: 0
+6T15 records: 2448
+6T16 c' < c: 96
+6T16 c' > c: 0
+6T16 formula fails: 0
+6T16 records: 4896
+7T5 c' < c: 240
+7T5 c' > c: 0
+7T5 formula fails: 0
+7T5 records: 2304
+8T37 c' < c: 0
+8T37 c' > c: 0
+8T37 formula fails: 0
+8T37 records: 1008
+8T43 c' < c: 0
+8T43 c' > c: 0
+8T43 formula fails: 0
+8T43 records: 1296
+9T27 c' < c: 0
+9T27 c' > c: 0
+9T27 formula fails: 0
+9T27 records: 792
+9T32 c' < c: 0
+9T32 c' > c: 0
+9T32 formula fails: 0
+9T32 records: 3168

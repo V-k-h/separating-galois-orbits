@@ -1,0 +1,28 @@
+relevant C4 types: [(4, 3), (5, 2), (6, 1)] raw sizes: {(6, 1): 3528, (5, 2): 2496, (4, 3): 2232}
+7T7-[7,4,10]-7-4111-52-g1  split 0  C3=(2, 1, 1, 1, 1, 1)  C4=(4, 3): |Ni| = 93, 1 component(s): [deg 93, genus 9]
+     orbit 0 dessin 0: {(93, 9, 7): 1}
+     orbit 0 dessin 1: {(93, 9, 7): 1}
+     orbit 0 dessin 2: {(93, 9, 7): 1}
+     orbit 0 dessin 3: {(93, 9, 7): 1}
+     orbit 0 dessin 4: {(93, 9, 7): 1}
+     orbit 0 dessin 5: {(93, 9, 7): 1}
+     orbit 1 dessin 0: {(93, 9, 7): 1}
+     orbit 1 dessin 1: {(93, 9, 7): 1}
+7T7-[7,4,10]-7-4111-52-g1  split 0  C3=(2, 1, 1, 1, 1, 1)  C4=(5, 2): |Ni| = 92, 1 component(s): [deg 92, genus 12]
+     orbit 0 dessin 0: {(92, 12, 7): 1}
+     orbit 0 dessin 1: {(92, 12, 7): 1}
+     orbit 0 dessin 2: {(92, 12, 7): 1}
+     orbit 0 dessin 3: {(92, 12, 7): 1}
+     orbit 0 dessin 4: {(92, 12, 7): 1}
+     orbit 0 dessin 5: {(92, 12, 7): 1}
+     orbit 1 dessin 0: {(92, 12, 7): 1}
+     orbit 1 dessin 1: {(92, 12, 7): 1}
+7T7-[7,4,10]-7-4111-52-g1  split 0  C3=(2, 1, 1, 1, 1, 1)  C4=(6, 1): |Ni| = 147, 1 component(s): [deg 147, genus 16]
+     orbit 0 dessin 0: {(147, 16, 7): 1}
+     orbit 0 dessin 1: {(147, 16, 7): 1}
+     orbit 0 dessin 2: {(147, 16, 7): 1}
+     orbit 0 dessin 3: {(147, 16, 7): 1}
+     orbit 0 dessin 4: {(147, 16, 7): 1}
+     orbit 0 dessin 5: {(147, 16, 7): 1}
+     orbit 1 dessin 0: {(147, 16, 7): 1}
+     orbit 1 dessin 1: {(147, 16, 7): 1}

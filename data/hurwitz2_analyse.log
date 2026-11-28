@@ -1,0 +1,43 @@
+== 7T6-[7,7,6]-7-7-322-g2 orbit sizes {0: 1, 1: 2, 2: 2, 3: 2} curves 87
+   orbits 0,1 (sizes 1,2): separated by 24 of 87 curves
+   orbits 0,2 (sizes 1,2): separated by 27 of 87 curves
+   orbits 0,3 (sizes 1,2): separated by 3 of 87 curves
+   orbits 1,2 (sizes 2,2): separated by 35 of 87 curves
+   orbits 1,3 (sizes 2,2): separated by 24 of 87 curves
+   orbits 2,3 (sizes 2,2): separated by 27 of 87 curves
+== 7T7-[5,12,12]-511-43-43-g1 orbit sizes {0: 4, 1: 2, 2: 2} curves 93
+   orbits 0,1 (sizes 4,2): separated by 13 of 93 curves
+   orbits 0,2 (sizes 4,2): separated by 13 of 93 curves
+   orbits 1,2 (sizes 2,2): separated by 3 of 93 curves
+== 7T7-[6,6,5]-61-61-511-g1 orbit sizes {0: 12, 1: 3, 2: 3} curves 101
+   orbits 0,1 (sizes 12,3): separated by 13 of 101 curves
+   orbits 0,2 (sizes 12,3): separated by 13 of 101 curves
+   orbits 1,2 (sizes 3,3): separated by 3 of 101 curves
+== 7T7-[7,4,10]-7-4111-52-g1 orbit sizes {0: 6, 1: 2} curves 92
+   orbits 0,1 (sizes 6,2): separated by 1 of 92 curves
+== 8T50-[10,10,3]-521-521-3311-g0 orbit sizes {0: 1, 1: 1, 2: 7, 3: 6} curves 140
+   orbits 0,1 (sizes 1,1): separated by 17 of 140 curves
+   orbits 0,2 (sizes 1,7): separated by 5 of 140 curves
+   orbits 0,3 (sizes 1,6): separated by 17 of 140 curves
+   orbits 1,2 (sizes 1,7): separated by 19 of 140 curves
+   orbits 1,3 (sizes 1,6): separated by 4 of 140 curves
+   orbits 2,3 (sizes 7,6): separated by 19 of 140 curves
+== 8T50-[8,4,4]-8-41111-44-g1 orbit sizes {0: 1, 1: 4} curves 112
+   orbits 0,1 (sizes 1,4): separated by 2 of 112 curves
+== 8T50-[8,4,6]-8-41111-62-g1 orbit sizes {0: 4, 1: 7} curves 119
+   orbits 0,1 (sizes 4,7): separated by 1 of 119 curves
+== 9T33-[10,10,4]-522-522-42111-g0 orbit sizes {0: 4, 1: 2} curves 162
+   orbits 0,1 (sizes 4,2): separated by 0 of 162 curves
+== 9T34-[10,12,6]-5211-432-3222-g0 orbit sizes {0: 1, 1: 8} curves 166
+   orbits 0,1 (sizes 1,8): separated by 0 of 166 curves
+== 9T34-[14,12,2]-72-432-222111-g0 orbit sizes {0: 1, 1: 8} curves 159
+   orbits 0,1 (sizes 1,8): separated by 0 of 159 curves
+== 9T34-[14,3,6]-72-33111-3222-g0 orbit sizes {0: 1, 1: 2} curves 153
+   orbits 0,1 (sizes 1,2): separated by 0 of 153 curves
+== 9T34-[15,20,2]-531-54-222111-g0 orbit sizes {0: 1, 1: 7} curves 157
+   orbits 0,1 (sizes 1,7): separated by 0 of 157 curves
+== 9T34-[20,4,6]-54-42111-3222-g0 orbit sizes {0: 4, 1: 2} curves 156
+   orbits 0,1 (sizes 4,2): separated by 0 of 156 curves
+== 9T34-[7,14,4]-711-72-411111-g0 orbit sizes {0: 1, 1: 1} curves 153
+   orbits 0,1 (sizes 1,1): separated by 0 of 153 curves
+non-constant cases: 0

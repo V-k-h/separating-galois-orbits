@@ -1,0 +1,19 @@
+census id degree 1 agree
+census 1-z degree 1 agree
+census 1/z degree 1 agree
+census z/(z-1) degree 1 agree
+census 1/(1-z) degree 1 agree
+census (z-1)/z degree 1 agree
+census z^2 degree 2 agree
+census z^3 degree 3 agree
+census 4z(1-z) degree 2 agree
+census B21 degree 3 agree
+census B31 degree 4 agree
+census B22 degree 4 agree
+census W2 degree 3 agree
+census W3 degree 3 agree
+census W4 degree 3 agree
+census W5 degree 3 agree
+census nu2 degree 4 agree
+census xi degree 6 agree
+census : 18 of 18 certified and equal to the stored recursion

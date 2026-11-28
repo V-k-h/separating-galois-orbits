@@ -1,0 +1,93 @@
+A5: |M| = 2, generating pairs 160, keys 38
+  E = Perf(120,1) |E| = 120 |K| = 2 K abelian true, distinct count functions 
+38, VIOLATIONS 0
+  E = Perf(960,1) |E| = 960 |K| = 16 K abelian true, distinct count functions 
+38, VIOLATIONS 0
+  E = Perf(960,2) |E| = 960 |K| = 16 K abelian true, distinct count functions 
+38, VIOLATIONS 0
+  E = Perf(1920,1) |E| = 1920 |K| = 
+32 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(1920,2) |E| = 1920 |K| = 
+32 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(1920,3) |E| = 1920 |K| = 
+32 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(1920,4) |E| = 1920 |K| = 
+32 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(1920,5) |E| = 1920 |K| = 
+32 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(1920,6) |E| = 1920 |K| = 
+32 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(1920,7) |E| = 1920 |K| = 
+32 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(3840,1) |E| = 3840 |K| = 
+64 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(3840,2) |E| = 3840 |K| = 
+64 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(3840,3) |E| = 3840 |K| = 
+64 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(3840,4) |E| = 3840 |K| = 
+64 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(3840,5) |E| = 3840 |K| = 
+64 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(3840,6) |E| = 3840 |K| = 
+64 K abelian true, distinct count functions 38, VIOLATIONS 0
+  E = Perf(3840,7) |E| = 3840 |K| = 
+64 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(7680,1) |E| = 7680 |K| = 
+128 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(7680,2) |E| = 7680 |K| = 
+128 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(7680,3) |E| = 7680 |K| = 
+128 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(7680,4) |E| = 7680 |K| = 
+128 K abelian false, distinct count functions 38, VIOLATIONS 0
+  E = Perf(7680,5) |E| = 7680 |K| = 
+128 K abelian true, distinct count functions 38, VIOLATIONS 0
+PSL(2,7): |M| = 2, generating pairs 592, keys 103
+  E = Perf(336,1) |E| = 336 |K| = 2 K abelian true, distinct count functions 
+103, VIOLATIONS 0
+  E = Perf(1344,1) |E| = 1344 |K| = 
+8 K abelian true, distinct count functions 81, VIOLATIONS 0
+  E = Perf(1344,2) |E| = 1344 |K| = 
+8 K abelian true, distinct count functions 81, VIOLATIONS 0
+S5: |M| = 2, generating pairs 330, keys 57
+  E = Small(240,89) |E| = 240 |K| = 
+2 K abelian true, distinct count functions 57, VIOLATIONS 0
+  E = Small(240,90) |E| = 240 |K| = 
+2 K abelian true, distinct count functions 57, VIOLATIONS 0
+  E = Small(240,91) |E| = 240 |K| = 
+2 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(240,189) |E| = 240 |K| = 
+2 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,217) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,218) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 57, VIOLATIONS 0
+  E = Small(480,219) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 57, VIOLATIONS 0
+  E = Small(480,943) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,944) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,945) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,946) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 57, VIOLATIONS 0
+  E = Small(480,947) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,948) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,949) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 57, VIOLATIONS 0
+  E = Small(480,950) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 57, VIOLATIONS 0
+  E = Small(480,951) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,952) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,953) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = Small(480,1186) |E| = 480 |K| = 
+4 K abelian true, distinct count functions 45, VIOLATIONS 0
+  E = C2 wr S5 |E| = 3840 |K| = 32 K abelian true, distinct count functions 
+45, VIOLATIONS 0

@@ -1,0 +1,765 @@
+{
+ "9T34-[20,4,6]-54-42111-3222-g0": {
+  "0": [
+   {
+    "point": "0:e4",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 17,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 20,
+      "exponent_sum": -4,
+      "expected": 4,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200,
+     "5": 13946558535000000000000000
+    },
+    "full": {
+     "3": true,
+     "5": true
+    }
+   },
+   {
+    "point": "0:e5",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 15,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 16,
+      "exponent_sum": -4,
+      "expected": 4,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "1:e2",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 23,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 22,
+      "exponent_sum": 12,
+      "expected": -12,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "1:e4",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 13,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 14,
+      "exponent_sum": 12,
+      "expected": -12,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "oo:e3",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 19,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 10,
+      "exponent_sum": -4,
+      "expected": 4,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   }
+  ],
+  "1": [
+   {
+    "point": "0:e4",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 21,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 12,
+      "exponent_sum": -4,
+      "expected": 4,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200,
+     "5": 13946558535000000000000000
+    },
+    "full": {
+     "3": true,
+     "5": true
+    }
+   },
+   {
+    "point": "0:e5",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 15,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 10,
+      "exponent_sum": -4,
+      "expected": 4,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "1:e2",
+    "error": "step size underflow"
+   },
+   {
+    "point": "1:e4",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 11,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 14,
+      "exponent_sum": 12,
+      "expected": -12,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "oo:e3",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 13,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 10,
+      "exponent_sum": -4,
+      "expected": 4,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   }
+  ]
+ },
+ "9T34-[7,14,4]-711-72-411111-g0": {
+  "0": [
+   {
+    "point": "0:e7",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 10,
+      "exponent_sum": 10,
+      "expected": -10,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 7,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200,
+     "5": 13946558535000000000000000
+    },
+    "full": {
+     "3": true,
+     "5": true
+    }
+   },
+   {
+    "point": "1:e2",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 8,
+      "exponent_sum": -6,
+      "expected": 6,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 21,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "1:e7",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 8,
+      "exponent_sum": -6,
+      "expected": 6,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 11,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "oo:e4",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 6,
+      "exponent_sum": -6,
+      "expected": 6,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 7,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   }
+  ],
+  "1": [
+   {
+    "point": "0:e7",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 10,
+      "exponent_sum": 10,
+      "expected": -10,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 7,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200,
+     "5": 13946558535000000000000000
+    },
+    "full": {
+     "3": true,
+     "5": true
+    }
+   },
+   {
+    "point": "1:e2",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 16,
+      "exponent_sum": -6,
+      "expected": 6,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 21,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "1:e7",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 8,
+      "exponent_sum": -6,
+      "expected": 6,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 11,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "oo:e4",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 6,
+      "exponent_sum": -6,
+      "expected": 6,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 7,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   }
+  ]
+ },
+ "9T34-[8,3,6]-81-3111111-63-g0": {
+  "0": [
+   {
+    "point": "0:e8",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 9,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 2,
+      "exponent_sum": -2,
+      "expected": 2,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200,
+     "5": 13946558535000000000000000
+    },
+    "full": {
+     "3": true,
+     "5": true
+    }
+   },
+   {
+    "point": "0:e1",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 27,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 6,
+      "exponent_sum": -2,
+      "expected": 2,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 40112656496640
+    },
+    "full": {
+     "3": false
+    }
+   },
+   {
+    "point": "1:e3",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 7,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 14,
+      "exponent_sum": 14,
+      "expected": -14,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "oo:e3",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 17,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 2,
+      "exponent_sum": -2,
+      "expected": 2,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "oo:e6",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 11,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 4,
+      "exponent_sum": -2,
+      "expected": 2,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   }
+  ],
+  "1": [
+   {
+    "point": "0:e1",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 31,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 14,
+      "exponent_sum": -2,
+      "expected": 2,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 40112656496640,
+     "5": 13946558535000000000000000
+    },
+    "full": {
+     "3": false,
+     "5": true
+    }
+   },
+   {
+    "point": "0:e8",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 9,
+      "exponent_sum": 9,
+      "expected": -9,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 2,
+      "exponent_sum": -2,
+      "expected": 2,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "1:e3",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 11,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 18,
+      "exponent_sum": 14,
+      "expected": -14,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "oo:e3",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 17,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 4,
+      "exponent_sum": -2,
+      "expected": 2,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   },
+   {
+    "point": "oo:e6",
+    "n": 9,
+    "genus_hyperelliptic": 4,
+    "checks": [
+     {
+      "loop": "0",
+      "length": 15,
+      "exponent_sum": -7,
+      "expected": 7,
+      "ok": true
+     },
+     {
+      "loop": "1",
+      "length": 6,
+      "exponent_sum": -2,
+      "expected": 2,
+      "ok": true
+     }
+    ],
+    "orders": {
+     "3": 131569513308979200
+    },
+    "full": {
+     "3": true
+    }
+   }
+  ]
+ }
+}

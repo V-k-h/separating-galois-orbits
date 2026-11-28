@@ -1,0 +1,41 @@
+relevant C4 types: [(3, 2, 2), (3, 3, 1), (4, 2, 1), (5, 1, 1), (7,)] raw sizes: {(3, 3, 1): 1617, (3, 2, 2): 1127, (4, 2, 1): 3724, (5, 1, 1): 3185, (7,): 3815}
+7T6-[7,7,6]-7-7-322-g2  split 0  C3=(3, 1, 1, 1, 1)  C4=(3, 2, 2): |Ni| = 161, 1 component(s): [deg 161, genus 26]
+     orbit 0 dessin 0: {(161, 26, 7): 1}
+     orbit 1 dessin 0: {(161, 26, 7): 1}
+     orbit 1 dessin 1: {(161, 26, 7): 1}
+     orbit 2 dessin 0: {(161, 26, 7): 1}
+     orbit 2 dessin 1: {(161, 26, 7): 1}
+     orbit 3 dessin 0: {(161, 26, 7): 1}
+     orbit 3 dessin 1: {(161, 26, 7): 1}
+7T6-[7,7,6]-7-7-322-g2  split 0  C3=(3, 1, 1, 1, 1)  C4=(3, 3, 1): |Ni| = 231, 1 component(s): [deg 231, genus 35]
+     orbit 0 dessin 0: {(231, 35, 7): 1}
+     orbit 1 dessin 0: {(231, 35, 7): 1}
+     orbit 1 dessin 1: {(231, 35, 7): 1}
+     orbit 2 dessin 0: {(231, 35, 7): 1}
+     orbit 2 dessin 1: {(231, 35, 7): 1}
+     orbit 3 dessin 0: {(231, 35, 7): 1}
+     orbit 3 dessin 1: {(231, 35, 7): 1}
+7T6-[7,7,6]-7-7-322-g2  split 0  C3=(3, 1, 1, 1, 1)  C4=(4, 2, 1): |Ni| = 532, 1 component(s): [deg 532, genus 88]
+     orbit 0 dessin 0: {(532, 88, 7): 2}
+     orbit 1 dessin 0: {(532, 88, 7): 2}
+     orbit 1 dessin 1: {(532, 88, 7): 2}
+     orbit 2 dessin 0: {(532, 88, 7): 2}
+     orbit 2 dessin 1: {(532, 88, 7): 2}
+     orbit 3 dessin 0: {(532, 88, 7): 2}
+     orbit 3 dessin 1: {(532, 88, 7): 2}
+7T6-[7,7,6]-7-7-322-g2  split 0  C3=(3, 1, 1, 1, 1)  C4=(5, 1, 1): |Ni| = 455, 1 component(s): [deg 455, genus 74]
+     orbit 0 dessin 0: {(455, 74, 7): 1}
+     orbit 1 dessin 0: {(455, 74, 7): 1}
+     orbit 1 dessin 1: {(455, 74, 7): 1}
+     orbit 2 dessin 0: {(455, 74, 7): 1}
+     orbit 2 dessin 1: {(455, 74, 7): 1}
+     orbit 3 dessin 0: {(455, 74, 7): 1}
+     orbit 3 dessin 1: {(455, 74, 7): 1}
+7T6-[7,7,6]-7-7-322-g2  split 0  C3=(3, 1, 1, 1, 1)  C4=(7,): |Ni| = 545, 2 component(s): [deg 262, genus 48]; [deg 283, genus 53]
+     orbit 0 dessin 0: {(262, 48, 7): 2, (283, 53, 7): 3}
+     orbit 1 dessin 0: {(262, 48, 7): 3, (283, 53, 7): 2}
+     orbit 1 dessin 1: {(262, 48, 7): 3, (283, 53, 7): 2}
+     orbit 2 dessin 0: {(262, 48, 7): 2, (283, 53, 7): 3}
+     orbit 2 dessin 1: {(262, 48, 7): 2, (283, 53, 7): 3}
+     orbit 3 dessin 0: {(262, 48, 7): 2, (283, 53, 7): 3}
+     orbit 3 dessin 1: {(283, 53, 7): 3, (262, 48, 7): 2}

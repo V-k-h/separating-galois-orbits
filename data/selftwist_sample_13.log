@@ -1,0 +1,4 @@
+HIT d=8 sym=True stab=('id', '1-z') types=[[4, 3, 1], [4, 3, 1], [3, 3, 1, 1]] twists={3: ['01'], 5: [], 7: []}
+HIT d=8 sym=True stab=('id', '1-z') types=[[4, 3, 1], [4, 3, 1], [3, 3, 1, 1]] twists={3: ['01'], 5: [], 7: []}
+HIT d=10 sym=True stab=('id', '1-z') types=[[3, 3, 2, 2], [3, 3, 2, 2], [3, 3, 3, 1]] twists={3: ['01'], 5: [], 7: []}
+seed 13: 1500 dessins sampled

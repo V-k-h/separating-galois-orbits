@@ -1,0 +1,78 @@
+== 8T50-[10,10,3]-521-521-3311-g0 orbit sizes [1, 1, 7, 6]
+  field t^7 - 2*t^6 + 2*t^5 - 10*t^4 + 10*t^3 - 4*t^2 + 28*t + 12 (deg 7, orbit ?), normalising cells ['0:5', '0:2', '0:1']
+    p=5 P=5.0 e=6 f=1: bad  to 0/1/oo: 1:5x1->0:1,1:0,oo:0; oo:1x2->0:2,1:0,oo:0; oo:3x2->0:2,1:0,oo:0  collisions: 1:5~oo:1 (2 pair(s), v=5/12); 1:5~oo:3 (2 pair(s), v=5/12); oo:1~oo:1 (1 pair(s), v=5/12); oo:1~oo:3 (4 pair(s), v=5/12); oo:3~oo:3 (1 pair(s), v=5/12)
+    p=5 P=5.1 e=1 f=1: bad  to 0/1/oo: 1:1x1->0:0,1:0,oo:1; 1:2x1->0:0,1:1,oo:0; oo:1x2->0:0,1:2,oo:0; oo:3x2->0:0,1:0,oo:2  collisions: 1:2~oo:1 (2 pair(s), v=1); oo:1~oo:1 (1 pair(s), v=1)
+    p=7 P=7.0 e=2 f=1: bad  to 0/1/oo: 1:1x1->0:0,1:0,oo:1; 1:2x1->0:0,1:0,oo:1; 1:5x1->0:0,1:0,oo:1; oo:1x2->0:0,1:0,oo:2; oo:3x2->0:0,1:0,oo:2
+    p=7 P=7.1 e=1 f=2: GOOD
+    p=7 P=7.2 e=1 f=3: GOOD
+  field Q (deg 1, orbit ('8T50-[10,10,3]-521-521-3311-g0', 0, False)), normalising cells ['0:5', '0:2', '0:1']
+    p=5 P=5 e=1 f=1: bad  to 0/1/oo: 1:1x1->0:0,1:0,oo:1; 1:2x1->0:0,1:1,oo:0; oo:1x2->0:0,1:1,oo:1; oo:3x2->0:0,1:2,oo:0  collisions: 1:2~oo:1 (1 pair(s), v=3); 1:2~oo:3 (2 pair(s), v=1/2); oo:1~oo:3 (2 pair(s), v=1/2); oo:3~oo:3 (1 pair(s), v=1/2)
+    p=7 P=7 e=1 f=1: bad  to 0/1/oo: 1:1x1->0:0,1:0,oo:1; 1:2x1->0:0,1:0,oo:1; 1:5x1->0:0,1:0,oo:1; oo:1x2->0:0,1:0,oo:2; oo:3x2->0:0,1:0,oo:2
+  field t^6 - 13*t^4 + 40*t^2 + 20 (deg 6, orbit ?), normalising cells ['0:5', '0:2', '0:1']
+    p=5 P=5.0 e=4 f=1: bad  to 0/1/oo: 1:1x1->0:0,1:0,oo:1; 1:2x1->0:0,1:1,oo:0; 1:5x1->0:1,1:0,oo:0; oo:1x2->0:0,1:1,oo:0  collisions: 1:2~oo:1 (1 pair(s), v=5/4)
+    p=5 P=5.1 e=1 f=2: bad  to 0/1/oo: 1:5x1->0:1,1:0,oo:0; oo:1x2->0:2,1:0,oo:0; oo:3x2->0:1,1:0,oo:0  collisions: 1:5~oo:1 (2 pair(s), v=1); 1:5~oo:3 (1 pair(s), v=1); oo:1~oo:1 (1 pair(s), v=3/2); oo:1~oo:3 (2 pair(s), v=3/2)
+    p=7 P=7.0 e=3 f=1: bad  to 0/1/oo: 1:1x1->0:0,1:0,oo:1; 1:2x1->0:0,1:0,oo:1; 1:5x1->0:0,1:0,oo:1; oo:1x2->0:0,1:0,oo:2; oo:3x2->0:0,1:0,oo:2
+    p=7 P=7.1 e=3 f=1: bad  collisions: 1:1~oo:1 (1 pair(s), v=7/3); 1:2~1:5 (1 pair(s), v=4/3); 1:2~oo:1 (1 pair(s), v=1/3); 1:2~oo:3 (2 pair(s), v=1/3); 1:5~oo:1 (1 pair(s), v=1/3); 1:5~oo:3 (2 pair(s), v=1/3); oo:1~oo:3 (2 pair(s), v=5/6); oo:3~oo:3 (1 pair(s), v=5/6)
+  field Q (deg 1, orbit ('8T50-[10,10,3]-521-521-3311-g0', 1, False)), normalising cells ['0:5', '0:2', '0:1']
+    p=5 P=5 e=1 f=1: bad  to 0/1/oo: 1:5x1->0:1,1:0,oo:0; oo:1x2->0:2,1:0,oo:0; oo:3x2->0:1,1:0,oo:0  collisions: 1:5~oo:1 (2 pair(s), v=1); 1:5~oo:3 (1 pair(s), v=1); oo:1~oo:1 (1 pair(s), v=3/2); oo:1~oo:3 (2 pair(s), v=3/2)
+    p=7 P=7 e=1 f=1: GOOD
+== 9T33-[10,10,4]-522-522-42111-g0 orbit sizes [4, 2]
+  field t^4 - 2*t^3 - 9*t^2 + 10*t + 4 (deg 4, orbit ?), normalising cells ['0:5', '1:5', 'oo:4']
+    p=5 P=5.0 e=2 f=1: bad  to 0/1/oo: 0:2x2->0:0,1:0,oo:1; 1:2x2->0:0,1:0,oo:1; oo:2x1->0:0,1:0,oo:1; oo:1x3->0:0,1:0,oo:1  collisions: 0:2~1:2 (2 pair(s), v=1/2); 0:2~oo:1 (3 pair(s), v=1/2); 1:2~oo:1 (3 pair(s), v=1/2); oo:1~oo:1 (1 pair(s), v=1)
+    p=5 P=5.1 e=1 f=2: bad  to 0/1/oo: oo:1x3->0:0,1:0,oo:1  collisions: 0:2~0:2 (1 pair(s), v=1/2); 0:2~1:2 (4 pair(s), v=1/2); 0:2~oo:2 (2 pair(s), v=1/2); 0:2~oo:1 (4 pair(s), v=1/2); 1:2~1:2 (1 pair(s), v=1/2); 1:2~oo:2 (2 pair(s), v=1/2); 1:2~oo:1 (4 pair(s), v=1/2); oo:2~oo:1 (2 pair(s), v=1/2); oo:1~oo:1 (1 pair(s), v=1/2)
+    p=7 P=7.0 e=4 f=1: bad  to 0/1/oo: 0:2x2->0:1,1:0,oo:1; 1:2x2->0:0,1:1,oo:1; oo:2x1->0:0,1:0,oo:1; oo:1x3->0:0,1:0,oo:3  collisions: 0:2~1:2 (1 pair(s), v=3/2); 0:2~oo:1 (1 pair(s), v=3/2); 1:2~oo:1 (1 pair(s), v=3/2)
+  field t^2 - t + 2 (deg 2, orbit ?), normalising cells ['0:5', '1:5', 'oo:4']
+    p=5 P=5.0 e=1 f=2: bad  to 0/1/oo: oo:1x3->0:0,1:0,oo:1  collisions: 0:2~0:2 (1 pair(s), v=1/2); 0:2~1:2 (4 pair(s), v=1/2); 0:2~oo:2 (2 pair(s), v=1/2); 0:2~oo:1 (4 pair(s), v=1/2); 1:2~1:2 (1 pair(s), v=1/2); 1:2~oo:2 (2 pair(s), v=1/2); 1:2~oo:1 (4 pair(s), v=1/2); oo:2~oo:1 (2 pair(s), v=1/2); oo:1~oo:1 (1 pair(s), v=1/2)
+    p=7 P=7.0 e=2 f=1: bad  to 0/1/oo: 0:2x2->0:1,1:0,oo:0; 1:2x2->0:0,1:1,oo:0; oo:2x1->0:0,1:0,oo:1; oo:1x3->0:0,1:0,oo:1  collisions: 0:2~1:2 (1 pair(s), v=1); 0:2~oo:1 (2 pair(s), v=1); 1:2~oo:1 (2 pair(s), v=1); oo:1~oo:1 (1 pair(s), v=1)
+== 9T34-[10,12,6]-5211-432-3222-g0 orbit sizes [1, 8]
+  field t^8 - 4*t^7 - 17*t^6 + 30*t^5 + 15*t^4 + 102*t^3 + 387*t^2 + 396*t + 90 (deg 8, orbit ?), normalising cells ['0:5', '0:2', '1:4']
+    p=5 P=5.0 e=1 f=1: bad  to 0/1/oo: 1:2x1->0:1,1:0,oo:0; 1:3x1->0:1,1:0,oo:0; oo:2x3->0:3,1:0,oo:0  collisions: 1:2~1:3 (1 pair(s), v=3); 1:2~oo:2 (3 pair(s), v=5/3); 1:3~oo:2 (3 pair(s), v=5/3); oo:2~oo:2 (3 pair(s), v=5/3)
+    p=5 P=5.1 e=6 f=1: bad  to 0/1/oo: 0:1x2->0:0,1:2,oo:0; oo:3x1->0:1,1:0,oo:0; oo:2x3->0:1,1:2,oo:0  collisions: 0:1~0:1 (1 pair(s), v=5/12); 0:1~oo:2 (4 pair(s), v=5/12); oo:3~oo:2 (1 pair(s), v=4/3); oo:2~oo:2 (1 pair(s), v=5/12)
+    p=5 P=5.2 e=1 f=1: bad  to 0/1/oo: 1:2x1->0:1,1:0,oo:0; 1:3x1->0:1,1:0,oo:0; oo:3x1->0:1,1:0,oo:0; oo:2x3->0:1,1:0,oo:0  collisions: 1:2~1:3 (1 pair(s), v=2); 1:2~oo:3 (1 pair(s), v=1); 1:2~oo:2 (1 pair(s), v=1); 1:3~oo:3 (1 pair(s), v=1); 1:3~oo:2 (1 pair(s), v=1); oo:3~oo:2 (1 pair(s), v=2)
+    p=7 P=7.0 e=3 f=1: bad  to 0/1/oo: 1:3x1->0:0,1:0,oo:1; oo:3x1->0:0,1:0,oo:1; oo:2x3->0:0,1:0,oo:2  collisions: 0:1~1:2 (1 pair(s), v=7/3); 0:1~oo:2 (1 pair(s), v=7/3); 1:2~oo:2 (1 pair(s), v=7/3); oo:3~oo:2 (2 pair(s), v=1/6); oo:2~oo:2 (1 pair(s), v=1/6)
+    p=7 P=7.1 e=3 f=1: bad  to 0/1/oo: 0:1x2->0:0,1:0,oo:2; 1:2x1->0:0,1:0,oo:1; 1:3x1->0:0,1:0,oo:1; oo:3x1->0:0,1:0,oo:1; oo:2x3->0:0,1:0,oo:3
+    p=7 P=7.2 e=1 f=2: GOOD
+  field Q (deg 1, orbit ('9T34-[10,12,6]-5211-432-3222-g0', 0, False)), normalising cells ['0:5', '0:2', '1:4']
+    p=5 P=5 e=1 f=1: bad  to 0/1/oo: 1:2x1->0:1,1:0,oo:0; 1:3x1->0:1,1:0,oo:0; oo:3x1->0:1,1:0,oo:0; oo:2x3->0:1,1:0,oo:0  collisions: 1:2~1:3 (1 pair(s), v=2); 1:2~oo:3 (1 pair(s), v=1); 1:2~oo:2 (1 pair(s), v=1); 1:3~oo:3 (1 pair(s), v=1); 1:3~oo:2 (1 pair(s), v=1); oo:3~oo:2 (1 pair(s), v=2)
+    p=7 P=7 e=1 f=1: bad  to 0/1/oo: 0:1x1->0:0,1:0,oo:1; 0:1x1->0:0,1:0,oo:1; 1:2x1->0:0,1:0,oo:1; 1:3x1->0:0,1:0,oo:1; oo:3x1->0:0,1:0,oo:1; oo:2x3->0:0,1:0,oo:3
+== 9T34-[14,12,2]-72-432-222111-g0 orbit sizes [1, 8]
+  field t^8 - 2*t^7 + 10*t^6 - 5*t^5 + t^4 + 58*t^3 - 68*t^2 + 91*t - 32 (deg 8, orbit ?), normalising cells ['0:7', '0:2', '1:4']
+    p=5 P=5.0 e=2 f=1: bad  to 0/1/oo: 1:2x1->0:1,1:0,oo:0; 1:3x1->0:1,1:0,oo:0; oo:1x3->0:1,1:0,oo:0; oo:2x3->0:2,1:0,oo:0  collisions: 1:2~1:3 (1 pair(s), v=9/2); 1:2~oo:1 (1 pair(s), v=7/2); 1:2~oo:2 (2 pair(s), v=7/2); 1:3~oo:1 (1 pair(s), v=7/2); 1:3~oo:2 (2 pair(s), v=7/2); oo:1~oo:2 (2 pair(s), v=4); oo:2~oo:2 (1 pair(s), v=4)
+    p=5 P=5.1 e=1 f=6: GOOD
+    p=7 P=7.0 e=5 f=1: bad  to 0/1/oo: 1:2x1->0:0,1:1,oo:0; 1:3x1->0:0,1:0,oo:1; oo:1x3->0:0,1:3,oo:0; oo:2x3->0:0,1:3,oo:0  collisions: 1:2~oo:1 (3 pair(s), v=1/5/8/5); 1:2~oo:2 (3 pair(s), v=1/5); oo:1~oo:1 (3 pair(s), v=1/5); oo:1~oo:2 (9 pair(s), v=1/5); oo:2~oo:2 (3 pair(s), v=1/5)
+    p=7 P=7.1 e=3 f=1: bad  to 0/1/oo: oo:1x3->0:1,1:2,oo:0; oo:2x3->0:3,1:0,oo:0  collisions: oo:1~oo:1 (1 pair(s), v=7/6); oo:1~oo:2 (3 pair(s), v=2/3); oo:2~oo:2 (3 pair(s), v=2/3)
+  field Q (deg 1, orbit ('9T34-[14,12,2]-72-432-222111-g0', 0, False)), normalising cells ['0:7', '0:2', '1:4']
+    p=5 P=5 e=1 f=1: GOOD
+    p=7 P=7 e=1 f=1: bad  to 0/1/oo: 1:2x1->0:0,1:1,oo:0; 1:3x1->0:0,1:0,oo:1; oo:1x3->0:0,1:2,oo:0  collisions: 1:2~oo:1 (2 pair(s), v=1); oo:1~oo:1 (1 pair(s), v=1); oo:1~oo:2 (3 pair(s), v=1/3); oo:2~oo:2 (3 pair(s), v=1/3)
+== 9T34-[14,3,6]-72-33111-3222-g0 orbit sizes [1, 2]
+  field t^2 - t - 5 (deg 2, orbit ?), normalising cells ['0:7', '0:2', 'oo:3']
+    p=5 P=5.0 e=1 f=1: bad  to 0/1/oo: 1:3x2->0:0,1:2,oo:0; 1:1x3->0:2,1:1,oo:0; oo:2x3->0:1,1:1,oo:1  collisions: 1:3~1:3 (1 pair(s), v=1/2); 1:3~1:1 (2 pair(s), v=1/2); 1:3~oo:2 (2 pair(s), v=1/2); 1:1~1:1 (1 pair(s), v=7/2); 1:1~oo:2 (3 pair(s), v=3/7/2)
+    p=5 P=5.1 e=1 f=1: GOOD
+    p=7 P=7.0 e=2 f=1: bad  to 0/1/oo: 1:3x2->0:0,1:2,oo:0; 1:1x3->0:0,1:3,oo:0; oo:2x3->0:0,1:1,oo:2  collisions: 1:3~1:3 (1 pair(s), v=1/4); 1:3~1:1 (6 pair(s), v=1/4); 1:3~oo:2 (2 pair(s), v=1/4); 1:1~1:1 (3 pair(s), v=1/4); 1:1~oo:2 (3 pair(s), v=1/4/2)
+  field Q (deg 1, orbit ('9T34-[14,3,6]-72-33111-3222-g0', 0, False)), normalising cells ['0:7', '0:2', 'oo:3']
+    p=5 P=5 e=1 f=1: GOOD
+    p=7 P=7 e=1 f=1: bad  to 0/1/oo: 1:1x1->0:0,1:1,oo:0; 1:1x2->0:0,1:1,oo:0; oo:2x3->0:0,1:1,oo:2  collisions: 1:1~1:1 (1 pair(s), v=1); 1:1~oo:2 (1 pair(s), v=1); 1:1~1:3 (2 pair(s), v=1/2); 1:1~oo:2 (1 pair(s), v=1); 1:3~1:3 (1 pair(s), v=1/2)
+== 9T34-[15,20,2]-531-54-222111-g0 orbit sizes [1, 7]
+  field t^7 - 3*t^3 - 12*t^2 - 2*t + 12 (deg 7, orbit ?), normalising cells ['0:5', '0:3', '0:1']
+    p=5 P=5.0 e=2 f=2: bad  to 0/1/oo: 1:5x1->0:1,1:0,oo:0; oo:1x3->0:2,1:0,oo:0; oo:2x3->0:2,1:0,oo:0  collisions: 1:5~oo:1 (2 pair(s), v=5/4); 1:5~oo:2 (2 pair(s), v=5/4); oo:1~oo:1 (1 pair(s), v=5/4); oo:1~oo:2 (4 pair(s), v=5/4); oo:2~oo:2 (1 pair(s), v=5/4)
+    p=5 P=5.1 e=1 f=3: bad  to 0/1/oo: 1:5x1->0:1,1:0,oo:0; oo:1x3->0:1,1:0,oo:0; oo:2x3->0:2,1:0,oo:0  collisions: 1:5~oo:1 (1 pair(s), v=1); 1:5~oo:2 (2 pair(s), v=1); oo:1~oo:2 (2 pair(s), v=3/2); oo:2~oo:2 (1 pair(s), v=3/2)
+    p=7 P=7.0 e=1 f=7: GOOD
+  field Q (deg 1, orbit ('9T34-[15,20,2]-531-54-222111-g0', 0, False)), normalising cells ['0:5', '0:3', '0:1']
+    p=5 P=5 e=1 f=1: bad  to 0/1/oo: 1:5x1->0:1,1:0,oo:0; oo:1x3->0:1,1:0,oo:0; oo:2x3->0:2,1:0,oo:0  collisions: 1:5~oo:1 (1 pair(s), v=1); 1:5~oo:2 (2 pair(s), v=1); oo:1~oo:2 (2 pair(s), v=3/2); oo:2~oo:2 (1 pair(s), v=3/2)
+    p=7 P=7 e=1 f=1: GOOD
+== 9T34-[20,4,6]-54-42111-3222-g0 orbit sizes [4, 2]
+  field t^4 - 9*t^2 - 16*t + 57 (deg 4, orbit ?), normalising cells ['0:5', '0:4', '1:4']
+    p=5 P=5.0 e=1 f=1: bad  to 0/1/oo: 1:2x1->0:0,1:1,oo:0; 1:1x3->0:0,1:2,oo:1; oo:3x1->0:0,1:1,oo:0; oo:2x3->0:0,1:3,oo:0  collisions: 1:2~1:1 (2 pair(s), v=2); 1:2~oo:3 (1 pair(s), v=2); 1:2~oo:2 (3 pair(s), v=1/3); 1:1~1:1 (1 pair(s), v=2); 1:1~oo:3 (2 pair(s), v=2); 1:1~oo:2 (6 pair(s), v=1/3); oo:3~oo:2 (3 pair(s), v=1/3); oo:2~oo:2 (3 pair(s), v=1/3)
+    p=5 P=5.1 e=3 f=1: bad  to 0/1/oo: 1:1x3->0:0,1:2,oo:0; oo:3x1->0:1,1:0,oo:0; oo:2x3->0:1,1:2,oo:0  collisions: 1:1~1:1 (1 pair(s), v=5/6); 1:1~oo:2 (4 pair(s), v=5/6); oo:3~oo:2 (1 pair(s), v=4/3); oo:2~oo:2 (1 pair(s), v=5/6)
+    p=7 P=7.0 e=2 f=1: bad  to 0/1/oo: 1:2x1->0:0,1:0,oo:1; 1:1x3->0:0,1:0,oo:1; oo:3x1->0:0,1:0,oo:1; oo:2x3->0:0,1:0,oo:2  collisions: 1:1~1:1 (1 pair(s), v=7/4); 1:1~oo:2 (2 pair(s), v=7/4)
+    p=7 P=7.1 e=1 f=2: GOOD
+  field t^2 - 7 (deg 2, orbit ?), normalising cells ['0:5', '0:4', '1:4']
+    p=5 P=5.0 e=1 f=2: bad  to 0/1/oo: 1:2x1->0:0,1:1,oo:0; 1:1x3->0:0,1:2,oo:1; oo:2x3->0:0,1:2,oo:0  collisions: 1:2~1:1 (2 pair(s), v=1); 1:2~oo:2 (2 pair(s), v=1); 1:1~1:1 (1 pair(s), v=1); 1:1~oo:2 (4 pair(s), v=1); oo:3~oo:2 (1 pair(s), v=1); oo:2~oo:2 (1 pair(s), v=1)
+    p=7 P=7.0 e=2 f=1: bad  to 0/1/oo: 1:2x1->0:0,1:0,oo:1; 1:1x3->0:0,1:0,oo:1; oo:3x1->0:0,1:0,oo:1; oo:2x3->0:0,1:0,oo:2  collisions: 1:1~1:1 (1 pair(s), v=7/4); 1:1~oo:2 (2 pair(s), v=7/4)
+== 9T34-[7,14,4]-711-72-411111-g0 orbit sizes [1, 1]
+  field Q (deg 1, orbit ('9T34-[7,14,4]-711-72-411111-g0', 0, False)), normalising cells ['0:7', '1:7', '1:2']
+    p=5 P=5 e=1 f=1: bad  to 0/1/oo: 0:1x2->0:0,1:2,oo:0; oo:4x1->0:0,1:1,oo:0; oo:1x5->0:0,1:3,oo:2  collisions: 0:1~0:1 (1 pair(s), v=3/2); 0:1~oo:4 (2 pair(s), v=1); 0:1~oo:1 (6 pair(s), v=1/3/2/4); oo:4~oo:1 (3 pair(s), v=1/2); oo:1~oo:1 (3 pair(s), v=1/3/2)
+    p=7 P=7 e=1 f=1: bad  to 0/1/oo: 0:1x2->0:0,1:0,oo:2; oo:1x5->0:0,1:0,oo:2  collisions: oo:4~oo:1 (3 pair(s), v=1/3); oo:1~oo:1 (3 pair(s), v=1/3)
+  field Q (deg 1, orbit ('9T34-[7,14,4]-711-72-411111-g0', 1, False)), normalising cells ['0:7', '1:7', '1:2']
+    p=5 P=5 e=1 f=1: GOOD
+    p=7 P=7 e=1 f=1: bad  to 0/1/oo: 0:1x2->0:0,1:0,oo:2; oo:1x5->0:0,1:0,oo:2  collisions: oo:4~oo:1 (3 pair(s), v=1/3); oo:1~oo:1 (3 pair(s), v=1/3)

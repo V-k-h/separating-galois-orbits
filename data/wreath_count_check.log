@@ -1,0 +1,5 @@
+T=S3, G=S3 on 3 k=3 |E|=1296 classes=22 triples=243 nonzero=117 mismatches=0 total=46656
+T=C3, G=S3 on 3 k=3 |E|=162 classes=22 triples=243 nonzero=81 mismatches=0 total=729
+T=C3, G=A4 on 4 k=4 |E|=972 classes=39 triples=486 nonzero=162 mismatches=0 total=6561
+T=S3, G=A4 on 4 (3,3,2.2) k=4 |E|=15552 classes=39 triples=486 nonzero=239 mismatches=0 total=1679616
+T=Q8, G=D4 on 4 k=4 |E|=32768 classes=230 triples=5625 nonzero=1395 mismatches=0 total=16777216

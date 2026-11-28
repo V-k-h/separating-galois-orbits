@@ -1,0 +1,208 @@
+{
+ "identification": [
+  {
+   "field": "t^2 - 3*t + 13/5",
+   "disc": -35,
+   "embedding": 0,
+   "q": "(1.5-0.5916079783099616j)",
+   "r": "(1+0j)",
+   "cycle_types": [
+    [
+     6,
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     2,
+     2
+    ],
+    [
+     6,
+     1,
+     1,
+     1
+    ]
+   ],
+   "enumerated_index": 2,
+   "mirror_index": 1
+  },
+  {
+   "field": "t^2 - 3*t + 13/5",
+   "disc": -35,
+   "embedding": 1,
+   "q": "(1.5+0.5916079783099616j)",
+   "r": "(1+0j)",
+   "cycle_types": [
+    [
+     6,
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     2,
+     2
+    ],
+    [
+     6,
+     1,
+     1,
+     1
+    ]
+   ],
+   "enumerated_index": 1,
+   "mirror_index": 2
+  },
+  {
+   "field": "t^2 - 4*t + 8/5",
+   "disc": 60,
+   "embedding": 0,
+   "q": "(0.45080666151703325+0j)",
+   "r": "(0.12701665379258312+0j)",
+   "cycle_types": [
+    [
+     6,
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     2,
+     2
+    ],
+    [
+     6,
+     1,
+     1,
+     1
+    ]
+   ],
+   "enumerated_index": 0,
+   "mirror_index": 0
+  },
+  {
+   "field": "t^2 - 4*t + 8/5",
+   "disc": 60,
+   "embedding": 1,
+   "q": "(3.549193338482967+0j)",
+   "r": "(7.872983346207417+0j)",
+   "cycle_types": [
+    [
+     6,
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     2,
+     2
+    ],
+    [
+     6,
+     1,
+     1,
+     1
+    ]
+   ],
+   "enumerated_index": 3,
+   "mirror_index": 3
+  }
+ ],
+ "composite_checks": [
+  {
+   "phi": "1/z",
+   "triple": 2,
+   "agree": true
+  },
+  {
+   "phi": "1/z",
+   "triple": 1,
+   "agree": true
+  },
+  {
+   "phi": "1/z",
+   "triple": 0,
+   "agree": true
+  },
+  {
+   "phi": "z^2",
+   "triple": 2,
+   "agree": true
+  },
+  {
+   "phi": "z^2",
+   "triple": 1,
+   "agree": true
+  },
+  {
+   "phi": "z^2",
+   "triple": 0,
+   "agree": true
+  },
+  {
+   "phi": "4z(1-z)",
+   "triple": 2,
+   "agree": true
+  },
+  {
+   "phi": "4z(1-z)",
+   "triple": 1,
+   "agree": true
+  },
+  {
+   "phi": "4z(1-z)",
+   "triple": 0,
+   "agree": true
+  },
+  {
+   "phi": "B21",
+   "triple": 2,
+   "agree": true
+  },
+  {
+   "phi": "B21",
+   "triple": 1,
+   "agree": true
+  },
+  {
+   "phi": "B21",
+   "triple": 0,
+   "agree": true
+  },
+  {
+   "phi": "W4",
+   "triple": 2,
+   "agree": true
+  },
+  {
+   "phi": "W4",
+   "triple": 1,
+   "agree": true
+  },
+  {
+   "phi": "W4",
+   "triple": 0,
+   "agree": true
+  },
+  {
+   "phi": "xi",
+   "triple": 2,
+   "agree": true
+  },
+  {
+   "phi": "xi",
+   "triple": 1,
+   "agree": true
+  },
+  {
+   "phi": "xi",
+   "triple": 0,
+   "agree": true
+  }
+ ]
+}

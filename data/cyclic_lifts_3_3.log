@@ -1,0 +1,24 @@
+[      2s] 1/23 7T6-[5,4,6]-511-421-322-g0 orbit 1 dessin 2: 365 assignments, 1.6s
+[      7s] 2/23 8T50-[10,10,3]-521-521-3311-g0 orbit 3 dessin 2: 1094 assignments, 5.2s
+[     14s] 3/23 8T50-[12,12,3]-431-431-3311-g0 orbit 1 dessin 2: 1094 assignments, 7.1s
+[     20s] 4/23 9T34-[10,12,6]-5211-432-3222-g0 orbit 1 dessin 0: 1094 assignments, 6.3s
+[     22s] 5/23 9T34-[14,12,2]-72-432-222111-g0 orbit 1 dessin 3: 365 assignments, 2.1s
+[     25s] 6/23 9T34-[15,20,2]-531-54-222111-g0 orbit 1 dessin 3: 365 assignments, 2.2s
+[     25s] 7/23 9T34-[8,3,6]-81-3111111-63-g0 orbit 0 dessin 0: 122 assignments, 0.7s
+[     25s] 8/23 7T6-[7,4,4]-7-421-421-g1 orbit 1 dessin 2: 1 assignments, 0.0s
+[     25s] 9/23 7T6-[7,4,5]-7-421-511-g1 orbit 0 dessin 0: 1 assignments, 0.0s
+[     25s] 10/23 7T6-[7,4,5]-7-421-511-g1 orbit 1 dessin 0: 1 assignments, 0.0s
+[     25s] 11/23 7T6-[7,4,6]-7-421-322-g1 orbit 1 dessin 4: 1 assignments, 0.0s
+[     25s] 12/23 7T6-[7,5,5]-7-511-511-g1 orbit 0 dessin 2: 1 assignments, 0.0s
+[     25s] 13/23 7T6-[7,5,6]-7-511-322-g1 orbit 1 dessin 1: 1 assignments, 0.0s
+[     25s] 14/23 7T7-[10,10,5]-52-52-511-g1 orbit 1 dessin 0: 1 assignments, 0.0s
+[     25s] 15/23 7T7-[12,12,3]-43-43-331-g1 orbit 1 dessin 2: 1 assignments, 0.0s
+[     25s] 16/23 7T7-[6,6,5]-61-61-511-g1 orbit 0 dessin 3: 1 assignments, 0.0s
+[     26s] 17/23 7T7-[6,6,5]-61-61-511-g1 orbit 2 dessin 0: 1 assignments, 0.0s
+[     78s] 18/23 8T33-[6,6,3]-62-62-3311-g1 orbit 1 dessin 0: 122 assignments, 52.4s
+[     78s] 19/23 8T49-[6,6,3]-62-62-3311-g1 orbit 0 dessin 0: 1 assignments, 0.0s
+[     78s] 20/23 8T50-[8,4,6]-8-41111-62-g1 orbit 0 dessin 2: 1 assignments, 0.0s
+[    511s] 21/23 9T23-[6,6,6]-621-621-621-g1 orbit 1 dessin 1: 3281 assignments, 433.1s
+[    511s] 22/23 7T6-[7,7,6]-7-7-322-g2 orbit 2 dessin 0: 1 assignments, 0.1s
+[    511s] 23/23 7T7-[7,12,12]-7-43-43-g2 orbit 3 dessin 1: 1 assignments, 0.2s
+done

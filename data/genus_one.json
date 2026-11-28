@@ -1,0 +1,34 @@
+[
+ {
+  "passport": "6T4-[3,3,3]-33-33-33-g1",
+  "orbit": 0,
+  "orbit_size": 1,
+  "constant": true,
+  "factorisations": [
+   {
+    "m": 2,
+    "quotient": "3T1-[3,3,3]-3-3-3-g1",
+    "quotient_orbit": 0,
+    "count": 1,
+    "quotient_orbit_size": 1,
+    "permuted": false
+   }
+  ]
+ },
+ {
+  "passport": "8T2-[4,4,2]-44-44-2222-g1",
+  "orbit": 0,
+  "orbit_size": 1,
+  "constant": true,
+  "factorisations": [
+   {
+    "m": 2,
+    "quotient": "4T1-[4,4,2]-4-4-22-g1",
+    "quotient_orbit": 0,
+    "count": 1,
+    "quotient_orbit_size": 1,
+    "permuted": false
+   }
+  ]
+ }
+]

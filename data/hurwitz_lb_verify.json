@@ -1,0 +1,1749 @@
+{
+ "7T6-[7,7,4]-7-7-421-g2": {
+  "passport": "7T6-[7,7,4]-7-7-421-g2",
+  "size": 20,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      2,
+      2
+     ],
+     "(3, 2, 2)"
+    ],
+    "nielsen": 784,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "7T6-[7,7,5]-7-7-511-g2": {
+  "passport": "7T6-[7,7,5]-7-7-511-g2",
+  "size": 24,
+  "old_bound": 4,
+  "new_bound": 6,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1)"
+    ],
+    "nielsen": 560,
+    "agree": true
+   },
+   {
+    "config": [
+     "1",
+     [
+      2,
+      2
+     ],
+     "(3, 2, 2)"
+    ],
+    "nielsen": 665,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "7T7-[7,10,10]-7-52-52-g2": {
+  "passport": "7T7-[7,10,10]-7-52-52-g2",
+  "size": 12,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(5, 1, 1)"
+    ],
+    "nielsen": 738,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "7T7-[7,6,6]-7-61-61-g2": {
+  "passport": "7T7-[7,6,6]-7-61-61-g2",
+  "size": 38,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(6, 1)"
+    ],
+    "nielsen": 2800,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T40-[8,8,3]-8-8-3311-g2": {
+  "passport": "8T40-[8,8,3]-8-8-3311-g2",
+  "size": 2,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      4
+     ],
+     "(4, 1, 1, 1, 1)"
+    ],
+    "nielsen": 6656,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T40-[8,8,6]-8-8-62-g3": {
+  "passport": "8T40-[8,8,6]-8-8-62-g3",
+  "size": 2,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      4
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 10416,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T43-[8,8,3]-8-8-3311-g2": {
+  "passport": "8T43-[8,8,3]-8-8-3311-g2",
+  "size": 8,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 1, 1, 1, 1, 1)"
+    ],
+    "nielsen": 560,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T45-[6,6,4]-62-62-44-g2": {
+  "passport": "8T45-[6,6,4]-62-62-44-g2",
+  "size": 4,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(2, 2, 2, 2)"
+    ],
+    "nielsen": 56,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T46-[8,8,3]-8-8-3311-g2": {
+  "passport": "8T46-[8,8,3]-8-8-3311-g2",
+  "size": 4,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(8,)"
+    ],
+    "nielsen": 4272,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T47-[8,6,12]-8-62-431-g2": {
+  "passport": "8T47-[8,6,12]-8-62-431-g2",
+  "size": 8,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(8,)"
+    ],
+    "nielsen": 7840,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T48-[7,6,6]-71-62-62-g2": {
+  "passport": "8T48-[7,6,6]-71-62-62-g2",
+  "size": 4,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 1824,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T48-[7,7,7]-71-71-71-g2": {
+  "passport": "8T48-[7,7,7]-71-71-71-g2",
+  "size": 12,
+  "old_bound": 3,
+  "new_bound": 6,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 4242,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[15,15,15]-53-53-53-g2": {
+  "passport": "8T49-[15,15,15]-53-53-53-g2",
+  "size": 20,
+  "old_bound": 10,
+  "new_bound": 13,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 1182,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[15,15,3]-53-53-3311-g1": {
+  "passport": "8T49-[15,15,3]-53-53-3311-g1",
+  "size": 12,
+  "old_bound": 3,
+  "new_bound": 5,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 425,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[15,15,4]-53-53-44-g2": {
+  "passport": "8T49-[15,15,4]-53-53-44-g2",
+  "size": 12,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      4
+     ],
+     "(4, 1, 1, 1, 1)"
+    ],
+    "nielsen": 1904,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[6,15,6]-62-53-62-g2": {
+  "passport": "8T49-[6,15,6]-62-53-62-g2",
+  "size": 34,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(6, 2)"
+    ],
+    "nielsen": 3840,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[7,15,15]-71-53-53-g2": {
+  "passport": "8T49-[7,15,15]-71-53-53-g2",
+  "size": 52,
+  "old_bound": 3,
+  "new_bound": 6,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 1182,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[7,15,3]-71-53-3311-g1": {
+  "passport": "8T49-[7,15,3]-71-53-3311-g1",
+  "size": 22,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 679,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[7,15,5]-71-53-5111-g1": {
+  "passport": "8T49-[7,15,5]-71-53-5111-g1",
+  "size": 26,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 637,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[7,6,6]-71-62-62-g2": {
+  "passport": "8T49-[7,6,6]-71-62-62-g2",
+  "size": 64,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 1824,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[7,7,15]-71-71-53-g2": {
+  "passport": "8T49-[7,7,15]-71-71-53-g2",
+  "size": 108,
+  "old_bound": 3,
+  "new_bound": 6,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 2394,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[7,7,3]-71-71-3311-g1": {
+  "passport": "8T49-[7,7,3]-71-71-3311-g1",
+  "size": 20,
+  "old_bound": 3,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 679,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[7,7,4]-71-71-44-g2": {
+  "passport": "8T49-[7,7,4]-71-71-44-g2",
+  "size": 30,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      4
+     ],
+     "(4, 1, 1, 1, 1)"
+    ],
+    "nielsen": 5264,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T49-[7,7,7]-71-71-71-g2": {
+  "passport": "8T49-[7,7,7]-71-71-71-g2",
+  "size": 177,
+  "old_bound": 7,
+  "new_bound": 11,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 4242,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[10,10,15]-521-521-53-g1": {
+  "passport": "8T50-[10,10,15]-521-521-53-g1",
+  "size": 51,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(5, 2, 1)"
+    ],
+    "nielsen": 6081,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[10,10,4]-521-521-44-g1": {
+  "passport": "8T50-[10,10,4]-521-521-44-g1",
+  "size": 30,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      4
+     ],
+     "(2, 2, 2, 2)"
+    ],
+    "nielsen": 315,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[12,12,4]-431-431-44-g1": {
+  "passport": "8T50-[12,12,4]-431-431-44-g1",
+  "size": 18,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      4
+     ],
+     "(4, 1, 1, 1, 1)"
+    ],
+    "nielsen": 1808,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[15,12,12]-53-431-431-g1": {
+  "passport": "8T50-[15,12,12]-53-431-431-g1",
+  "size": 35,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(4, 3, 1)"
+    ],
+    "nielsen": 4185,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[7,10,10]-71-521-521-g1": {
+  "passport": "8T50-[7,10,10]-71-521-521-g1",
+  "size": 105,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 1995,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[7,12,12]-71-431-431-g1": {
+  "passport": "8T50-[7,12,12]-71-431-431-g1",
+  "size": 67,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 1409,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[8,10,4]-8-521-44-g2": {
+  "passport": "8T50-[8,10,4]-8-521-44-g2",
+  "size": 30,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      4
+     ],
+     "(2, 2, 2, 2)"
+    ],
+    "nielsen": 332,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[8,3,10]-8-3311-521-g1": {
+  "passport": "8T50-[8,3,10]-8-3311-521-g1",
+  "size": 28,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      4
+     ],
+     "(2, 2, 2, 2)"
+    ],
+    "nielsen": 260,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[8,7,4]-8-71-41111-g1": {
+  "passport": "8T50-[8,7,4]-8-71-41111-g1",
+  "size": 15,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      4
+     ],
+     "(4, 1, 1, 1, 1)"
+    ],
+    "nielsen": 236,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[8,8,15]-8-8-53-g3": {
+  "passport": "8T50-[8,8,15]-8-8-53-g3",
+  "size": 76,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(8,)"
+    ],
+    "nielsen": 8768,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[8,8,3]-8-8-3311-g2": {
+  "passport": "8T50-[8,8,3]-8-8-3311-g2",
+  "size": 28,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(8,)"
+    ],
+    "nielsen": 4272,
+    "agree": true
+   },
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 1, 1, 1, 1, 1)"
+    ],
+    "nielsen": 560,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[8,8,5]-8-8-5111-g2": {
+  "passport": "8T50-[8,8,5]-8-8-5111-g2",
+  "size": 56,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(8,)"
+    ],
+    "nielsen": 5536,
+    "agree": true
+   },
+   {
+    "config": [
+     "oo",
+     [
+      4
+     ],
+     "(4, 1, 1, 1, 1)"
+    ],
+    "nielsen": 6656,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[8,8,6]-8-8-3221-g2": {
+  "passport": "8T50-[8,8,6]-8-8-3221-g2",
+  "size": 46,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      2,
+      2
+     ],
+     "(2, 2, 1, 1, 1, 1)"
+    ],
+    "nielsen": 1678,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "8T50-[8,8,7]-8-8-71-g3": {
+  "passport": "8T50-[8,8,7]-8-8-71-g3",
+  "size": 174,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 3, 1, 1)"
+    ],
+    "nielsen": 4272,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T32-[9,9,3]-9-9-33111-g2": {
+  "passport": "9T32-[9,9,3]-9-9-33111-g2",
+  "size": 24,
+  "old_bound": 3,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 1, 1, 1, 1, 1, 1)"
+    ],
+    "nielsen": 1098,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[15,12,12]-531-432-432-g1": {
+  "passport": "9T33-[15,12,12]-531-432-432-g1",
+  "size": 76,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 2103,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[15,15,15]-531-531-531-g1": {
+  "passport": "9T33-[15,15,15]-531-531-531-g1",
+  "size": 185,
+  "old_bound": 9,
+  "new_bound": 13,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 3704,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[6,6,15]-621-621-531-g1": {
+  "passport": "9T33-[6,6,15]-621-621-531-g1",
+  "size": 290,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 5412,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[7,10,4]-711-522-441-g1": {
+  "passport": "9T33-[7,10,4]-711-522-441-g1",
+  "size": 43,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      4
+     ],
+     "(4, 1, 1, 1, 1, 1)"
+    ],
+    "nielsen": 844,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[7,12,12]-711-432-432-g1": {
+  "passport": "9T33-[7,12,12]-711-432-432-g1",
+  "size": 93,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 2103,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[7,15,15]-711-531-531-g1": {
+  "passport": "9T33-[7,15,15]-711-531-531-g1",
+  "size": 164,
+  "old_bound": 4,
+  "new_bound": 6,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 3704,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[7,15,3]-711-531-333-g1": {
+  "passport": "9T33-[7,15,3]-711-531-333-g1",
+  "size": 20,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 420,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[7,6,6]-711-621-621-g1": {
+  "passport": "9T33-[7,6,6]-711-621-621-g1",
+  "size": 241,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 5412,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[7,7,10]-711-711-522-g1": {
+  "passport": "9T33-[7,7,10]-711-711-522-g1",
+  "size": 85,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      4
+     ],
+     "(4, 1, 1, 1, 1, 1)"
+    ],
+    "nielsen": 1393,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[7,7,15]-711-711-531-g1": {
+  "passport": "9T33-[7,7,15]-711-711-531-g1",
+  "size": 136,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 2982,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[7,7,7]-711-711-711-g1": {
+  "passport": "9T33-[7,7,7]-711-711-711-g1",
+  "size": 68,
+  "old_bound": 6,
+  "new_bound": 9,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 2016,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,12,12]-9-432-432-g2": {
+  "passport": "9T33-[9,12,12]-9-432-432-g2",
+  "size": 120,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 1131,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,15,15]-9-531-531-g2": {
+  "passport": "9T33-[9,15,15]-9-531-531-g2",
+  "size": 352,
+  "old_bound": 3,
+  "new_bound": 6,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 3306,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,15,3]-9-531-33111-g1": {
+  "passport": "9T33-[9,15,3]-9-531-33111-g1",
+  "size": 48,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 816,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,15,3]-9-531-333-g2": {
+  "passport": "9T33-[9,15,3]-9-531-333-g2",
+  "size": 32,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 894,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,15,5]-9-531-51111-g1": {
+  "passport": "9T33-[9,15,5]-9-531-51111-g1",
+  "size": 44,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 588,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,15,7]-9-531-711-g2": {
+  "passport": "9T33-[9,15,7]-9-531-711-g2",
+  "size": 384,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 3556,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,3,5]-9-333-51111-g1": {
+  "passport": "9T33-[9,3,5]-9-333-51111-g1",
+  "size": 6,
+  "old_bound": 1,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 31,
+    "agree": true
+   },
+   {
+    "config": [
+     "0",
+     [
+      5
+     ],
+     "(5, 1, 1, 1, 1)"
+    ],
+    "nielsen": 620,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,3,7]-9-333-711-g2": {
+  "passport": "9T33-[9,3,7]-9-333-711-g2",
+  "size": 37,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 350,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,5,7]-9-51111-711-g1": {
+  "passport": "9T33-[9,5,7]-9-51111-711-g1",
+  "size": 30,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 350,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,6,6]-9-621-621-g2": {
+  "passport": "9T33-[9,6,6]-9-621-621-g2",
+  "size": 516,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 5172,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,7,3]-9-711-33111-g1": {
+  "passport": "9T33-[9,7,3]-9-711-33111-g1",
+  "size": 34,
+  "old_bound": 1,
+  "new_bound": 2,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 816,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,7,7]-9-711-711-g2": {
+  "passport": "9T33-[9,7,7]-9-711-711-g2",
+  "size": 351,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 3570,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,9,15]-9-9-531-g3": {
+  "passport": "9T33-[9,9,15]-9-9-531-g3",
+  "size": 608,
+  "old_bound": 3,
+  "new_bound": 6,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 5536,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,9,3]-9-9-33111-g2": {
+  "passport": "9T33-[9,9,3]-9-9-33111-g2",
+  "size": 87,
+  "old_bound": 4,
+  "new_bound": 6,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 894,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,9,3]-9-9-333-g3": {
+  "passport": "9T33-[9,9,3]-9-9-333-g3",
+  "size": 45,
+  "old_bound": 3,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 490,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,9,5]-9-9-51111-g2": {
+  "passport": "9T33-[9,9,5]-9-9-51111-g2",
+  "size": 112,
+  "old_bound": 4,
+  "new_bound": 5,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 882,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T33-[9,9,7]-9-9-711-g3": {
+  "passport": "9T33-[9,9,7]-9-9-711-g3",
+  "size": 693,
+  "old_bound": 4,
+  "new_bound": 8,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 6440,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[14,14,3]-72-72-33111-g1": {
+  "passport": "9T34-[14,14,3]-72-72-33111-g1",
+  "size": 36,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(7, 2)"
+    ],
+    "nielsen": 6258,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[14,14,3]-72-72-333-g2": {
+  "passport": "9T34-[14,14,3]-72-72-333-g2",
+  "size": 22,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(7, 2)"
+    ],
+    "nielsen": 3570,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[14,15,14]-72-531-72-g2": {
+  "passport": "9T34-[14,15,14]-72-531-72-g2",
+  "size": 244,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(7, 2)"
+    ],
+    "nielsen": 41060,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[15,20,20]-531-54-54-g2": {
+  "passport": "9T34-[15,20,20]-531-54-54-g2",
+  "size": 120,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 3262,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[20,20,3]-54-54-33111-g1": {
+  "passport": "9T34-[20,20,3]-54-54-33111-g1",
+  "size": 22,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(5, 4)"
+    ],
+    "nielsen": 3262,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[20,20,3]-54-54-333-g2": {
+  "passport": "9T34-[20,20,3]-54-54-333-g2",
+  "size": 10,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(5, 4)"
+    ],
+    "nielsen": 1770,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[6,15,6]-63-531-63-g2": {
+  "passport": "9T34-[6,15,6]-63-531-63-g2",
+  "size": 148,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(6, 3)"
+    ],
+    "nielsen": 25060,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[6,6,3]-63-63-33111-g1": {
+  "passport": "9T34-[6,6,3]-63-63-33111-g1",
+  "size": 24,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(6, 3)"
+    ],
+    "nielsen": 3984,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[7,14,14]-711-72-72-g2": {
+  "passport": "9T34-[7,14,14]-711-72-72-g2",
+  "size": 272,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "oo",
+     [
+      3
+     ],
+     "(7, 2)"
+    ],
+    "nielsen": 46296,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[7,20,20]-711-54-54-g2": {
+  "passport": "9T34-[7,20,20]-711-54-54-g2",
+  "size": 146,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 3262,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[7,6,6]-711-63-63-g2": {
+  "passport": "9T34-[7,6,6]-711-63-63-g2",
+  "size": 178,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 1, 1, 1)"
+    ],
+    "nielsen": 3984,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[8,15,8]-81-531-81-g2": {
+  "passport": "9T34-[8,15,8]-81-531-81-g2",
+  "size": 648,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(8, 1)"
+    ],
+    "nielsen": 116640,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[8,8,3]-81-81-33111-g1": {
+  "passport": "9T34-[8,8,3]-81-81-33111-g1",
+  "size": 58,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(8, 1)"
+    ],
+    "nielsen": 13296,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[8,8,3]-81-81-333-g2": {
+  "passport": "9T34-[8,8,3]-81-81-333-g2",
+  "size": 60,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(8, 1)"
+    ],
+    "nielsen": 11712,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[8,8,7]-81-81-711-g2": {
+  "passport": "9T34-[8,8,7]-81-81-711-g2",
+  "size": 600,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "1",
+     [
+      3
+     ],
+     "(8, 1)"
+    ],
+    "nielsen": 114240,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[9,14,14]-9-72-72-g3": {
+  "passport": "9T34-[9,14,14]-9-72-72-g3",
+  "size": 360,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 3570,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[9,20,20]-9-54-54-g3": {
+  "passport": "9T34-[9,20,20]-9-54-54-g3",
+  "size": 180,
+  "old_bound": 2,
+  "new_bound": 4,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 1770,
+    "agree": true
+   }
+  ],
+  "verified": true
+ },
+ "9T34-[9,6,6]-9-63-63-g3": {
+  "passport": "9T34-[9,6,6]-9-63-63-g3",
+  "size": 213,
+  "old_bound": 2,
+  "new_bound": 3,
+  "configs": [
+   {
+    "config": [
+     "0",
+     [
+      3
+     ],
+     "(3, 3, 3)"
+    ],
+    "nielsen": 2158,
+    "agree": true
+   }
+  ],
+  "verified": true
+ }
+}

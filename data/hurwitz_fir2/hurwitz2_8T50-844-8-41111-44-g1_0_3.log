@@ -1,0 +1,37 @@
+relevant C4 types: [(3, 3, 2), (4, 2, 2), (4, 3, 1), (5, 2, 1), (6, 1, 1), (8,)] raw sizes: {(4, 3, 1): 24096, (8,): 45504, (6, 1, 1): 17568, (5, 2, 1): 26496, (3, 3, 2): 9312, (4, 2, 2): 10944}
+8T50-[8,4,4]-8-41111-44-g1  split 0  C3=(3, 1, 1, 1, 1, 1)  C4=(3, 3, 2): |Ni| = 97, 1 component(s): [deg 97, genus 18]
+     orbit 0 dessin 0: {(97, 18, 8): 1}
+     orbit 1 dessin 0: {(97, 18, 8): 1}
+     orbit 1 dessin 1: {(97, 18, 8): 1}
+     orbit 1 dessin 2: {(97, 18, 8): 1}
+     orbit 1 dessin 3: {(97, 18, 8): 1}
+8T50-[8,4,4]-8-41111-44-g1  split 0  C3=(3, 1, 1, 1, 1, 1)  C4=(4, 2, 2): |Ni| = 107, 1 component(s): [deg 107, genus 20]
+     orbit 0 dessin 0: {(107, 20, 8): 1}
+     orbit 1 dessin 0: {(107, 20, 8): 1}
+     orbit 1 dessin 1: {(107, 20, 8): 1}
+     orbit 1 dessin 2: {(107, 20, 8): 1}
+     orbit 1 dessin 3: {(107, 20, 8): 1}
+8T50-[8,4,4]-8-41111-44-g1  split 0  C3=(3, 1, 1, 1, 1, 1)  C4=(4, 3, 1): |Ni| = 248, 1 component(s): [deg 248, genus 54]
+     orbit 0 dessin 0: {(248, 54, 8): 2}
+     orbit 1 dessin 0: {(248, 54, 8): 2}
+     orbit 1 dessin 1: {(248, 54, 8): 2}
+     orbit 1 dessin 2: {(248, 54, 8): 2}
+     orbit 1 dessin 3: {(248, 54, 8): 2}
+8T50-[8,4,4]-8-41111-44-g1  split 0  C3=(3, 1, 1, 1, 1, 1)  C4=(5, 2, 1): |Ni| = 276, 1 component(s): [deg 276, genus 54]
+     orbit 0 dessin 0: {(276, 54, 8): 2}
+     orbit 1 dessin 0: {(276, 54, 8): 2}
+     orbit 1 dessin 1: {(276, 54, 8): 2}
+     orbit 1 dessin 2: {(276, 54, 8): 2}
+     orbit 1 dessin 3: {(276, 54, 8): 2}
+8T50-[8,4,4]-8-41111-44-g1  split 0  C3=(3, 1, 1, 1, 1, 1)  C4=(6, 1, 1): |Ni| = 183, 1 component(s): [deg 183, genus 36]
+     orbit 0 dessin 0: {(183, 36, 8): 1}
+     orbit 1 dessin 0: {(183, 36, 8): 1}
+     orbit 1 dessin 1: {(183, 36, 8): 1}
+     orbit 1 dessin 2: {(183, 36, 8): 1}
+     orbit 1 dessin 3: {(183, 36, 8): 1}
+8T50-[8,4,4]-8-41111-44-g1  split 0  C3=(3, 1, 1, 1, 1, 1)  C4=(8,): |Ni| = 468, 1 component(s): [deg 468, genus 108]
+     orbit 0 dessin 0: {(468, 108, 8): 7}
+     orbit 1 dessin 0: {(468, 108, 8): 7}
+     orbit 1 dessin 1: {(468, 108, 8): 7}
+     orbit 1 dessin 2: {(468, 108, 8): 7}
+     orbit 1 dessin 3: {(468, 108, 8): 7}

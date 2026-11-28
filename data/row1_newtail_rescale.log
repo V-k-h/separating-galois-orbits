@@ -1,0 +1,36 @@
+=== Map index 3 ===
+N mod 7 factor: 0 (vanishes mod 7)
+D mod 7 factor: (2) * (x + 2)^8
+(N-D) mod 7 factor: (5) * (x + 2)^8
+disc_x(N - t*D) factored: (-205059286681016336281281166757690124774897235660333347175560009759361148700105681979139215258459465134179071495794220711140586447859121003840159928679275263250609610652567678455089673011200000000000) * (t - 1)^5 * t^5
+Detected 0:1 collision center a0 = 17/23 (mod 7 = 5)
+
+Local analysis around u = x - a0 for t in {2,3,4,5,6}:
+  t=2: v7(coeffs)=[9, 7, 7, 6, 5, 4, 3, 2, 0], NP slopes={2: 1, 1: 7}, 28 pair-diff vals={7/6: 21, 1: 7}
+  t=3: v7(coeffs)=[9, 7, 7, 6, 5, 4, 3, 2, 0], NP slopes={2: 1, 1: 7}, 28 pair-diff vals={7/6: 21, 1: 7}
+  t=4: v7(coeffs)=[9, 8, 7, 6, 5, 4, 3, 2, 0], NP slopes={9/8: 8}, 28 pair-diff vals={9/8: 28}
+  t=5: v7(coeffs)=[9, 7, 7, 6, 5, 4, 3, 2, 0], NP slopes={2: 1, 1: 7}, 28 pair-diff vals={7/6: 21, 1: 7}
+  t=6: v7(coeffs)=[9, 7, 7, 6, 5, 4, 3, 2, 0], NP slopes={2: 1, 1: 7}, 28 pair-diff vals={7/6: 21, 1: 7}
+
+Rescaling x = 17/23 + pi^9 y, t = 4 + pi^7 tt (pi^8 = 7):
+  Minimum pi-valuation = 72
+  y^0: min v_pi = 72, leading mod pi = 6
+  y^1: min v_pi = 72, leading mod pi = 5*tt_
+  y^2: min v_pi = 74, leading mod pi = 4
+  y^3: min v_pi = 75, leading mod pi = 5
+  y^4: min v_pi = 76, leading mod pi = 5
+  y^5: min v_pi = 77, leading mod pi = 4
+  y^6: min v_pi = 78, leading mod pi = 6
+  y^7: min v_pi = 79, leading mod pi = 5
+  y^8: min v_pi = 72, leading mod pi = 3
+  Reduced curve (divided by pi^72, mod pi): 3*y_^8 + 5*tt_*y_ + 6 = 0
+  With alpha = a + 4 (alpha^8 = 2 in GF(49)), y = alpha*z, T = 5*alpha*tt:
+  Reduced eq == -(z^8 - T*z + 1), i.e. T = z^7 + 1/z: True
+
+=== Map index 11 ===
+N mod 7 factor: (5) * (x + 3) * (x + 4)^2 * x^5
+D mod 7 factor: (x^2 + 5*x + 5) * (x^2 + 4*x + 5)^3
+(N-D) mod 7 factor: (4) * (x + 1) * (x + 5)^2 * (x + 6)^5
+disc_x(N - t*D) factored: (47200162250696519005143301838316440125440000000000000000000000000000000000000000000000000000000000000000000) * (t - 1)^5 * t^5
+No single mod-7 collision of degree 8 (good reduction control).
+

@@ -1,0 +1,5 @@
+{'p': 3, 'dim': 2, 'common_fixed_dim': 1, 'image_order': 3, 'Sp_order': 24, 'pole_image_order': 24}
+{'p': 5, 'dim': 4, 'common_fixed_dim': 1, 'image_order': 15000, 'Sp_order': 9360000, 'pole_image_order': 9360000}
+{'p': 7, 'dim': 6, 'common_fixed_dim': 1, 'image_order': 4648735526400, 'Sp_order': 546914437209907200, 'pole_image_order': 546914437209907200}
+{'p': 11, 'dim': 10, 'common_fixed_dim': 1}
+{'p': 13, 'dim': 12, 'common_fixed_dim': 1}
