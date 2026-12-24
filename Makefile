@@ -3,7 +3,7 @@
 SAGE ?= sage
 PY = cd code && $(SAGE) -python
 
-.PHONY: all data benchmark census genus1 library sweep singerman pullbacks braid mc mccells cycliclifts liftinv fourteen deficit selftwist scan figures tables linkingas mcspecht datacheck certificates hurwitz reduction reductioncensus certified hurwitzlb
+.PHONY: all data benchmark census genus1 library sweep singerman pullbacks braid mc mccells cycliclifts liftinv fourteen deficit selftwist scan figures tables linkingas mcspecht datacheck certificates hurwitz reduction reductioncensus certified hurwitzlb gvdata
 
 all: benchmark census genus1 library sweep singerman pullbacks braid mc mccells cycliclifts liftinv fourteen deficit selftwist scan linkingas mcspecht datacheck certificates hurwitz reduction certified figures tables
 
@@ -15,6 +15,14 @@ data/cache/BelyiDB:
 
 data: data/cache/BelyiDB
 	$(PY) belyidb.py
+
+# Certified monodromy of the LMFDB Belyi maps by Guillemot and Voight (results/*.json only); pinned commit 213afa1
+data/cache/belyi-monodromy:
+	mkdir -p data/cache
+	git clone -q https://gitlab.inria.fr/aguillem/belyi-monodromy.git data/cache/belyi-monodromy
+	cd data/cache/belyi-monodromy && git checkout -q 213afa1771896875c3d5d387d10801b23c12a8a4
+
+gvdata: data/cache/belyi-monodromy
 
 benchmark:
 	$(PY) enumerate_passport.py 9 6,1,1,1 5,2,2 6,1,1,1
@@ -142,7 +150,8 @@ scan: data
 
 # The two passports in which Guillemot-Voight found a stored map and its stored triple to disagree:
 # monodromy of every stored genus-1 map under every complex embedding (Section sec:census)
-datacheck: data
+datacheck: data gvdata
+	$(PY) gv_crosswalk.py > ../data/gv_crosswalk.log 2>&1
 	$(PY) genus1_monodromy.py > ../data/genus1_monodromy.log 2>&1
 	$(PY) census_completeness.py > ../data/census_completeness.log 2>&1
 	$(PY) genus1_belyi_check.py > ../data/genus1_belyi_check.log 2>&1
@@ -150,6 +159,7 @@ datacheck: data
 	$(PY) census_belyi_check.py > ../data/census_belyi_check.stdout 2>&1
 	$(PY) genus1_partition_exact.py > /dev/null
 	$(PY) certified_genus0_db.py > ../data/certified_genus0_db.stdout 2>&1
+	$(PY) certified_db_rest.py > ../data/certified_db_rest.stdout 2>&1
 	$(PY) negative_controls.py > /dev/null
 	mkdir -p data/orbit_partition_exact
 	$(PY) orbit_partition_exact.py > ../data/orbit_partition_exact/run.stdout 2>&1
@@ -161,6 +171,7 @@ datacheck: data
 certified: library
 	$(PY) biset_certificate.py > /dev/null
 	$(PY) h_rational.py > /dev/null
+	$(PY) cut_line_check.py > ../data/cut_line_check.log 2>&1
 	$(PY) certified_words.py census > ../data/certified_words_census.log 2>&1
 	$(PY) certified_words.py singerman > ../data/certified_words_singerman.log 2>&1
 	for k in 0 1 2 3 4 5 6 7 8 9; do (CW_LIMIT=1800 $(PY) certified_words.py library $$k 10 > ../data/certified_words_library_$$k.log 2>&1) & done; wait

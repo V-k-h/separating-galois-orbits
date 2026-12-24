@@ -7,6 +7,8 @@ p in {5, 7} and every prime P of K above p we decide whether X has potentially g
     (a) Igusa: v_P(J_{2i}^5 / J_10^i) >= 0 for i = 1..4 (Liu's criterion), J from the Igusa-Clebsch invariants;
     (b) root differences: the 6 branch points reduce to distinct points after a Moebius map (no proper cluster of
         size 2..4); read off from the valuations of the 15 root differences (Newton polygon of a resultant).
+    For genus 2 we also print the factorisation of f modulo P, after dividing by a power of a uniformiser so that f is
+    P-primitive: it shows which roots form the clusters (Prop. 9.13(c): (x^2 + 4x + 5)^3 for the quadratic orbits).
 Potentially bad reduction of X at P implies that the dessin has bad reduction at P.
 The orbit of each map is printed with its field, so the two orbits of each row can be compared.
 """
@@ -87,6 +89,15 @@ def newton_root_valuations(h, P):
     return sorted(vals)
 
 
+def reduction(f, P):
+    """Factorisation over the residue field of f / pi^v, with v the minimal P-valuation of the coefficients."""
+    K = f.base_ring()
+    v = min(c.valuation(P) for c in f.list() if c != 0)
+    g = f / K.uniformizer(P) ** v
+    F = K.residue_field(P)
+    return str(PolynomialRing(F, "x")([F(c) for c in g.list()]).factor())
+
+
 def cluster_test(f, P):
     """Valuations of the 15 root differences from the Newton polygon of Res_x(f(x), f(x+y))/y^6.
     Potentially good iff the differences are all equal, or split 10/5 (a cluster of five roots, which a Moebius
@@ -145,7 +156,7 @@ def main():
                         gc, sizes, _ = cluster_test(f, P)
                         res.append((int(P.ramification_index()), int(P.residue_class_degree()),
                                     "good" if gi else "BAD", [str(v) for v in vi],
-                                    "diffs:" + ("good" if gc else "BAD") + str(sizes)))
+                                    "diffs:" + ("good" if gc else "BAD") + str(sizes), "mod P: " + reduction(f, P)))
                     out[p] = res
             print("  map %d over %s: at 5 %s | at 7 %s" % (k, fstr, out[5], out[7]), flush=True)
 

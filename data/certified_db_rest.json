@@ -1,0 +1,1356 @@
+{
+ "8T50-[8,4,6]-8-41111-62-g1": {
+  "orbit_sizes": [
+   4,
+   7
+  ],
+  "orbits": [
+   {
+    "size": 4,
+    "proved_by": "A",
+    "map": 1,
+    "tried": [
+     1
+    ],
+    "triples": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   {
+    "size": 7,
+    "proved_by": "A",
+    "map": 2,
+    "tried": [
+     2
+    ],
+    "triples": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   }
+  ],
+  "partition_proved": true,
+  "embeddings": [
+   {
+    "map": 1,
+    "embedding": 0,
+    "triple": [
+     0,
+     0
+    ],
+    "error": null,
+    "seconds": 21.3
+   },
+   {
+    "map": 1,
+    "embedding": 1,
+    "triple": [
+     0,
+     1
+    ],
+    "error": null,
+    "seconds": 38.0
+   },
+   {
+    "map": 1,
+    "embedding": 2,
+    "triple": [
+     0,
+     3
+    ],
+    "error": null,
+    "seconds": 38.1
+   },
+   {
+    "map": 1,
+    "embedding": 3,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 18.4
+   },
+   {
+    "map": 2,
+    "embedding": 0,
+    "triple": [
+     1,
+     3
+    ],
+    "error": null,
+    "seconds": 27.3
+   },
+   {
+    "map": 2,
+    "embedding": 1,
+    "triple": [
+     1,
+     6
+    ],
+    "error": null,
+    "seconds": 32.1
+   },
+   {
+    "map": 2,
+    "embedding": 2,
+    "triple": [
+     1,
+     5
+    ],
+    "error": null,
+    "seconds": 31.2
+   },
+   {
+    "map": 2,
+    "embedding": 3,
+    "triple": [
+     1,
+     1
+    ],
+    "error": null,
+    "seconds": 25.1
+   },
+   {
+    "map": 2,
+    "embedding": 4,
+    "triple": [
+     1,
+     2
+    ],
+    "error": null,
+    "seconds": 24.8
+   },
+   {
+    "map": 2,
+    "embedding": 5,
+    "triple": [
+     1,
+     4
+    ],
+    "error": null,
+    "seconds": 30.4
+   },
+   {
+    "map": 2,
+    "embedding": 6,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 29.4
+   }
+  ]
+ },
+ "7T7-[7,4,10]-7-4111-52-g1": {
+  "orbit_sizes": [
+   6,
+   2
+  ],
+  "orbits": [
+   {
+    "size": 6,
+    "proved_by": "A",
+    "map": 1,
+    "tried": [
+     1
+    ],
+    "triples": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   {
+    "size": 2,
+    "proved_by": "A",
+    "map": 4,
+    "tried": [
+     4
+    ],
+    "triples": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   }
+  ],
+  "partition_proved": true,
+  "embeddings": [
+   {
+    "map": 1,
+    "embedding": 0,
+    "triple": [
+     0,
+     0
+    ],
+    "error": null,
+    "seconds": 15.8
+   },
+   {
+    "map": 1,
+    "embedding": 1,
+    "triple": [
+     0,
+     1
+    ],
+    "error": null,
+    "seconds": 24.3
+   },
+   {
+    "map": 1,
+    "embedding": 2,
+    "triple": [
+     0,
+     5
+    ],
+    "error": null,
+    "seconds": 24.0
+   },
+   {
+    "map": 1,
+    "embedding": 3,
+    "triple": [
+     0,
+     4
+    ],
+    "error": null,
+    "seconds": 31.4
+   },
+   {
+    "map": 1,
+    "embedding": 4,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 17.7
+   },
+   {
+    "map": 1,
+    "embedding": 5,
+    "triple": [
+     0,
+     3
+    ],
+    "error": null,
+    "seconds": 17.3
+   },
+   {
+    "map": 4,
+    "embedding": 0,
+    "triple": [
+     1,
+     1
+    ],
+    "error": null,
+    "seconds": 22.7
+   },
+   {
+    "map": 4,
+    "embedding": 1,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 14.7
+   }
+  ]
+ },
+ "8T48-[7,4,4]-71-4211-44-g1": {
+  "orbit_sizes": [
+   4,
+   4
+  ],
+  "orbits": [
+   {
+    "size": 4,
+    "proved_by": "A",
+    "map": 1,
+    "tried": [
+     1
+    ],
+    "triples": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   {
+    "size": 4,
+    "proved_by": "A",
+    "map": 5,
+    "tried": [
+     5
+    ],
+    "triples": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   }
+  ],
+  "partition_proved": true,
+  "embeddings": [
+   {
+    "map": 1,
+    "embedding": 0,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 23.3
+   },
+   {
+    "map": 1,
+    "embedding": 1,
+    "triple": [
+     0,
+     0
+    ],
+    "error": null,
+    "seconds": 23.2
+   },
+   {
+    "map": 1,
+    "embedding": 2,
+    "triple": [
+     0,
+     1
+    ],
+    "error": null,
+    "seconds": 37.9
+   },
+   {
+    "map": 1,
+    "embedding": 3,
+    "triple": [
+     0,
+     3
+    ],
+    "error": null,
+    "seconds": 40.2
+   },
+   {
+    "map": 2,
+    "embedding": 0,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 24.2
+   },
+   {
+    "map": 3,
+    "embedding": 0,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 24.5
+   },
+   {
+    "map": 4,
+    "embedding": 0,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 25.3
+   },
+   {
+    "map": 5,
+    "embedding": 0,
+    "triple": [
+     1,
+     2
+    ],
+    "error": null,
+    "seconds": 41.3
+   },
+   {
+    "map": 5,
+    "embedding": 1,
+    "triple": [
+     1,
+     1
+    ],
+    "error": null,
+    "seconds": 40.4
+   },
+   {
+    "map": 5,
+    "embedding": 2,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 31.9
+   },
+   {
+    "map": 5,
+    "embedding": 3,
+    "triple": [
+     1,
+     3
+    ],
+    "error": null,
+    "seconds": 32.0
+   }
+  ]
+ },
+ "8T48-[7,7,3]-71-71-3311-g1": {
+  "orbit_sizes": [
+   4,
+   2,
+   2
+  ],
+  "orbits": [
+   {
+    "size": 4,
+    "proved_by": "A",
+    "map": 1,
+    "tried": [
+     1
+    ],
+    "triples": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   {
+    "size": 2,
+    "proved_by": "A",
+    "map": 3,
+    "tried": [
+     3
+    ],
+    "triples": [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "size": 2,
+    "proved_by": "A",
+    "map": 4,
+    "tried": [
+     4
+    ],
+    "triples": [
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   }
+  ],
+  "partition_proved": true,
+  "embeddings": [
+   {
+    "map": 1,
+    "embedding": 0,
+    "triple": [
+     0,
+     3
+    ],
+    "error": null,
+    "seconds": 41.9
+   },
+   {
+    "map": 1,
+    "embedding": 1,
+    "triple": [
+     0,
+     0
+    ],
+    "error": null,
+    "seconds": 40.0
+   },
+   {
+    "map": 1,
+    "embedding": 2,
+    "triple": [
+     0,
+     1
+    ],
+    "error": null,
+    "seconds": 23.9
+   },
+   {
+    "map": 1,
+    "embedding": 3,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 23.9
+   },
+   {
+    "map": 3,
+    "embedding": 0,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 40.4
+   },
+   {
+    "map": 3,
+    "embedding": 1,
+    "triple": [
+     1,
+     1
+    ],
+    "error": null,
+    "seconds": 38.1
+   },
+   {
+    "map": 4,
+    "embedding": 0,
+    "triple": [
+     2,
+     0
+    ],
+    "error": null,
+    "seconds": 27.5
+   },
+   {
+    "map": 4,
+    "embedding": 1,
+    "triple": [
+     2,
+     1
+    ],
+    "error": null,
+    "seconds": 27.8
+   }
+  ]
+ },
+ "7T7-[6,6,5]-61-61-511-g1": {
+  "orbit_sizes": [
+   12,
+   3,
+   3
+  ],
+  "orbits": [
+   {
+    "size": 12,
+    "proved_by": "A",
+    "map": 1,
+    "tried": [
+     1
+    ],
+    "triples": [
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   {
+    "size": 3,
+    "proved_by": "A",
+    "map": 7,
+    "tried": [
+     7
+    ],
+    "triples": [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "size": 3,
+    "proved_by": "A",
+    "map": 11,
+    "tried": [
+     11
+    ],
+    "triples": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   }
+  ],
+  "partition_proved": true,
+  "embeddings": [
+   {
+    "map": 1,
+    "embedding": 0,
+    "triple": [
+     0,
+     5
+    ],
+    "error": null,
+    "seconds": 24.7
+   },
+   {
+    "map": 1,
+    "embedding": 1,
+    "triple": [
+     0,
+     1
+    ],
+    "error": null,
+    "seconds": 22.4
+   },
+   {
+    "map": 1,
+    "embedding": 2,
+    "triple": [
+     0,
+     0
+    ],
+    "error": null,
+    "seconds": 45.3
+   },
+   {
+    "map": 1,
+    "embedding": 3,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 41.7
+   },
+   {
+    "map": 1,
+    "embedding": 4,
+    "triple": [
+     0,
+     11
+    ],
+    "error": null,
+    "seconds": 26.9
+   },
+   {
+    "map": 1,
+    "embedding": 5,
+    "triple": [
+     0,
+     7
+    ],
+    "error": null,
+    "seconds": 26.6
+   },
+   {
+    "map": 1,
+    "embedding": 6,
+    "triple": [
+     0,
+     3
+    ],
+    "error": null,
+    "seconds": 48.0
+   },
+   {
+    "map": 1,
+    "embedding": 7,
+    "triple": [
+     0,
+     6
+    ],
+    "error": null,
+    "seconds": 47.7
+   },
+   {
+    "map": 1,
+    "embedding": 8,
+    "triple": [
+     0,
+     8
+    ],
+    "error": null,
+    "seconds": 31.8
+   },
+   {
+    "map": 1,
+    "embedding": 9,
+    "triple": [
+     0,
+     9
+    ],
+    "error": null,
+    "seconds": 32.0
+   },
+   {
+    "map": 1,
+    "embedding": 10,
+    "triple": [
+     0,
+     10
+    ],
+    "error": null,
+    "seconds": 25.0
+   },
+   {
+    "map": 1,
+    "embedding": 11,
+    "triple": [
+     0,
+     4
+    ],
+    "error": null,
+    "seconds": 24.6
+   },
+   {
+    "map": 7,
+    "embedding": 0,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 40.6
+   },
+   {
+    "map": 7,
+    "embedding": 1,
+    "triple": [
+     1,
+     2
+    ],
+    "error": null,
+    "seconds": 38.1
+   },
+   {
+    "map": 7,
+    "embedding": 2,
+    "triple": [
+     1,
+     1
+    ],
+    "error": null,
+    "seconds": 26.9
+   },
+   {
+    "map": 8,
+    "embedding": 0,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 38.5
+   },
+   {
+    "map": 9,
+    "embedding": 0,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 38.9
+   },
+   {
+    "map": 11,
+    "embedding": 0,
+    "triple": [
+     2,
+     1
+    ],
+    "error": null,
+    "seconds": 26.0
+   },
+   {
+    "map": 11,
+    "embedding": 1,
+    "triple": [
+     2,
+     0
+    ],
+    "error": null,
+    "seconds": 26.1
+   },
+   {
+    "map": 11,
+    "embedding": 2,
+    "triple": [
+     2,
+     2
+    ],
+    "error": null,
+    "seconds": 22.5
+   }
+  ]
+ },
+ "7T6-[7,7,6]-7-7-322-g2": {
+  "orbit_sizes": [
+   1,
+   2,
+   2,
+   2
+  ],
+  "orbits": [
+   {
+    "size": 1,
+    "proved_by": "A",
+    "map": 1,
+    "tried": [
+     1
+    ],
+    "triples": [
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "size": 2,
+    "proved_by": "A",
+    "map": 2,
+    "tried": [
+     2
+    ],
+    "triples": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "size": 2,
+    "proved_by": "A",
+    "map": 4,
+    "tried": [
+     4
+    ],
+    "triples": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      0
+     ]
+    ]
+   },
+   {
+    "size": 2,
+    "proved_by": "A",
+    "map": 5,
+    "tried": [
+     5
+    ],
+    "triples": [
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      0
+     ]
+    ]
+   }
+  ],
+  "partition_proved": true,
+  "embeddings": [
+   {
+    "map": 1,
+    "embedding": 0,
+    "triple": [
+     0,
+     0
+    ],
+    "error": null,
+    "seconds": 12.8
+   },
+   {
+    "map": 2,
+    "embedding": 0,
+    "triple": [
+     1,
+     1
+    ],
+    "error": null,
+    "seconds": 624.8
+   },
+   {
+    "map": 2,
+    "embedding": 1,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 671.8
+   },
+   {
+    "map": 3,
+    "embedding": 0,
+    "triple": [
+     1,
+     1
+    ],
+    "error": null,
+    "seconds": 620.7
+   },
+   {
+    "map": 4,
+    "embedding": 0,
+    "triple": [
+     2,
+     1
+    ],
+    "error": null,
+    "seconds": 148.2
+   },
+   {
+    "map": 4,
+    "embedding": 1,
+    "triple": [
+     2,
+     0
+    ],
+    "error": null,
+    "seconds": 69.4
+   },
+   {
+    "map": 5,
+    "embedding": 0,
+    "triple": [
+     3,
+     1
+    ],
+    "error": null,
+    "seconds": 45.6
+   },
+   {
+    "map": 5,
+    "embedding": 1,
+    "triple": [
+     3,
+     0
+    ],
+    "error": null,
+    "seconds": 50.8
+   }
+  ]
+ },
+ "8T50-[12,12,3]-431-431-3311-g0": {
+  "orbit_sizes": [
+   6,
+   5,
+   2
+  ],
+  "orbits": [
+   {
+    "size": 6,
+    "proved_by": "A",
+    "map": 1,
+    "tried": [
+     1
+    ],
+    "triples": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4
+     ]
+    ]
+   },
+   {
+    "size": 5,
+    "proved_by": "A",
+    "map": 2,
+    "tried": [
+     2
+    ],
+    "triples": [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "size": 2,
+    "proved_by": "A",
+    "map": 7,
+    "tried": [
+     7
+    ],
+    "triples": [
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      0
+     ]
+    ]
+   }
+  ],
+  "partition_proved": true,
+  "embeddings": [
+   {
+    "map": 1,
+    "embedding": 0,
+    "triple": [
+     0,
+     1
+    ],
+    "error": null,
+    "seconds": 366.6
+   },
+   {
+    "map": 1,
+    "embedding": 1,
+    "triple": [
+     0,
+     3
+    ],
+    "error": null,
+    "seconds": 388.3
+   },
+   {
+    "map": 1,
+    "embedding": 2,
+    "triple": [
+     0,
+     2
+    ],
+    "error": null,
+    "seconds": 385.6
+   },
+   {
+    "map": 1,
+    "embedding": 3,
+    "triple": [
+     0,
+     5
+    ],
+    "error": null,
+    "seconds": 113.9
+   },
+   {
+    "map": 1,
+    "embedding": 4,
+    "triple": [
+     0,
+     0
+    ],
+    "error": null,
+    "seconds": 116.9
+   },
+   {
+    "map": 1,
+    "embedding": 5,
+    "triple": [
+     0,
+     4
+    ],
+    "error": null,
+    "seconds": 758.9
+   },
+   {
+    "map": 2,
+    "embedding": 0,
+    "triple": [
+     1,
+     3
+    ],
+    "error": null,
+    "seconds": 323.1
+   },
+   {
+    "map": 2,
+    "embedding": 1,
+    "triple": [
+     1,
+     2
+    ],
+    "error": null,
+    "seconds": 311.2
+   },
+   {
+    "map": 2,
+    "embedding": 2,
+    "triple": [
+     1,
+     0
+    ],
+    "error": null,
+    "seconds": 136.6
+   },
+   {
+    "map": 2,
+    "embedding": 3,
+    "triple": [
+     1,
+     4
+    ],
+    "error": null,
+    "seconds": 134.0
+   },
+   {
+    "map": 2,
+    "embedding": 4,
+    "triple": [
+     1,
+     1
+    ],
+    "error": null,
+    "seconds": 133.0
+   },
+   {
+    "map": 7,
+    "embedding": 0,
+    "triple": [
+     2,
+     1
+    ],
+    "error": null,
+    "seconds": 729.9
+   },
+   {
+    "map": 7,
+    "embedding": 1,
+    "triple": [
+     2,
+     0
+    ],
+    "error": null,
+    "seconds": 650.6
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{"map": 1, "embedding": 0, "triple": [0, 0], "error": null, "chart": "1/phi", "seconds": 12.8}
+{"map": 2, "embedding": 0, "triple": [1, 1], "error": null, "chart": "phi", "seconds": 624.8}
+{"map": 2, "embedding": 1, "triple": [1, 0], "error": null, "chart": "phi", "seconds": 671.8}
+{"map": 3, "embedding": 0, "triple": [1, 1], "error": null, "chart": "phi", "seconds": 620.7}
+{"map": 4, "embedding": 0, "triple": [2, 1], "error": null, "chart": "phi", "seconds": 148.2}
+{"map": 4, "embedding": 1, "triple": [2, 0], "error": null, "chart": "phi", "seconds": 69.4}
+{"map": 5, "embedding": 0, "triple": [3, 1], "error": null, "chart": "phi", "seconds": 45.6}
+{"map": 5, "embedding": 1, "triple": [3, 0], "error": null, "chart": "phi", "seconds": 50.8}

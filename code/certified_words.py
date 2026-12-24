@@ -163,7 +163,8 @@ def refine(F, z, w_ball, it=6):
     Z = CB(complex(z))
     Wc = CB(w_ball.mid())
     for _ in range(it):
-        dz = F.f(Z, Wc) / (horner(F.Nd, Z) - Wc * horner(F.Dd, Z))
+        dfz = (horner(F.Nd, Z) - Wc * horner(F.Dd, Z)) if hasattr(F, "Nd") else F.df(Z, Wc)   # Map / pencil
+        dz = F.f(Z, Wc) / dfz
         Z = CB(Z.mid() - dz.mid())
     return complex(Z.mid())
 
@@ -409,7 +410,8 @@ def certified_recursion(F, order_points):
 
 def on_lines(F, pb):
     """{a: +1} for a in {0, 1} such that the fibre point in box pb lies exactly on Re z = a (proved in QQbar);
-    raises if its side is undecided but it is not on the line."""
+    raises if its side is undecided but it is not on the line.  The fibre point is the unique root of
+    num - den/2 in the open rational square of pb (Krawczyk), and it is selected by exact comparisons."""
     out = {}
     for a in (0, 1):
         if side(*pb, a) != 0:
@@ -419,8 +421,12 @@ def on_lines(F, pb):
         num, den = F.exact
         P = R([QQbar(c) for c in num]) - QQbar(1) / 2 * R([QQbar(c) for c in den])
         roots = [r for r, _ in P.roots(QQbar)]
-        c = complex(pb[0])
-        r = min(roots, key=lambda t: abs(complex(t) - c))
+        c, rad = pb
+        cr, ci, rr = qf(c.real), qf(c.imag), qf(rad)
+        inside = [t for t in roots if cr - rr < t.real() < cr + rr and ci - rr < t.imag() < ci + rr]
+        if len(inside) != 1:
+            raise ArithmeticError("%d roots in the certified box of a fibre point" % len(inside))
+        r = inside[0]
         if r.real() == a:
             out[a] = 1
         else:

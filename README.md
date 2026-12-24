@@ -27,6 +27,8 @@ git and about 600 MB of disk space for a sparse clone of BelyiDB.
 make data        # sparse clone of BelyiDB at commit aa663d2, then the orbit data in data/
 make census      # the census with the standard invariants
 make datacheck   # completeness, the exact Belyi check, and the proofs that the stored orbits are the Galois orbits
+                 # (also clones the certified monodromy results of Guillemot and Voight, about 5 MB, at a
+                 # pinned commit, for the comparison in code/gv_crosswalk.py)
 ```
 
 Use `make SAGE=/path/to/sage <target>` if `sage` is not on your `PATH`. Most targets take minutes, some take hours.

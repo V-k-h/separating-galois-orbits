@@ -1,0 +1,16 @@
+8T50-[12,12,3]-431-431-3311-g0 map 1 embedding 0 -> (0, 1)  367s
+8T50-[12,12,3]-431-431-3311-g0 map 1 embedding 1 -> (0, 3)  388s
+8T50-[12,12,3]-431-431-3311-g0 map 1 embedding 2 -> (0, 2)  386s
+8T50-[12,12,3]-431-431-3311-g0 map 1 embedding 3 -> (0, 5)  114s
+8T50-[12,12,3]-431-431-3311-g0 map 1 embedding 4 -> (0, 0)  117s
+8T50-[12,12,3]-431-431-3311-g0 map 1 embedding 5 -> (0, 4)  759s
+8T50-[12,12,3]-431-431-3311-g0 map 2 embedding 0 -> (1, 3)  323s
+8T50-[12,12,3]-431-431-3311-g0 map 2 embedding 1 -> (1, 2)  311s
+8T50-[12,12,3]-431-431-3311-g0 map 2 embedding 2 -> (1, 0)  137s
+8T50-[12,12,3]-431-431-3311-g0 map 2 embedding 3 -> (1, 4)  134s
+8T50-[12,12,3]-431-431-3311-g0 map 2 embedding 4 -> (1, 1)  133s
+8T50-[12,12,3]-431-431-3311-g0 map 7 embedding 0 -> (2, 1)  730s
+8T50-[12,12,3]-431-431-3311-g0 map 7 embedding 1 -> (2, 0)  651s
+8T50-[12,12,3]-431-431-3311-g0 orbits [(6, 'A', 1), (5, 'A', 2), (2, 'A', 7)] partition proved: True
+7T6-[7,7,6]-7-7-322-g2 orbits [(1, 'A', 1), (2, 'A', 2), (2, 'A', 4), (2, 'A', 5)] partition proved: True
+orbit partition proved for 7 of the 7 passports

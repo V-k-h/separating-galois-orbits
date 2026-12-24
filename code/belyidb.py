@@ -6,7 +6,8 @@ orbits (lists of permutation triples), degree, genus, size and monodromy group
 order.  Output is cached as data/belyidb_orbits.json.
 
 Triples are stored as 1-based image lists [s0, s1, s_inf]; Magma composes
-permutations as right actions, and s0*s1*s_inf = 1 (checked in `load`).
+permutations as right actions, and s_inf*s1*s0 = 1 (checked when this module is run
+as a script; census.convert inverts s0 and s1 to get our convention s0 s1 s_inf = 1).
 """
 import glob
 import json
@@ -102,8 +103,8 @@ if __name__ == "__main__":
         for orb in r["orbits"]:
             for t in orb:
                 a, b, c = (tuple(v - 1 for v in p) for p in t)
-                if mul(mul(a, b), c) != identity(len(a)):
+                if mul(mul(c, b), a) != identity(len(a)):
                     bad_prod += 1
-    print("triples violating s0*s1*s_inf = 1 (right action):", bad_prod)
+    print("triples violating s_inf*s1*s0 = 1 (right action):", bad_prod)
     split = [r for r in with_orbits if len(r["orbits"]) >= 2]
     print(len(split), "passports with >= 2 Galois orbits;", sum(r["bad"] for r in split), "flagged bad")
